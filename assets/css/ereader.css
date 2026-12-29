@@ -71,3 +71,8 @@ a { color: #0066cc; text-decoration: none; }
 .box-person .t, .box-yield .t { display: block; font-weight: 700; margin-bottom: 6pt; }
 figure.plate { break-before: page; }
 figure.plate svg { width: 100%; height: auto; }
+
+/* B5 封面：版心比 A4 窄，封面按 B5 满版，否则 Chrome 会把整册缩到 0.73。 */
+@page :first { size: B5; margin: 0; }
+.cover-page, .cover-page svg { width: 176mm; height: 250mm; }
+.cover-page { margin-left: calc(50% - 88mm); }

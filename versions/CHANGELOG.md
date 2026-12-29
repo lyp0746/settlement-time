@@ -1,3 +1,11 @@
+## 2026-12-30　二十轮：三处修（封面不满版／目录跳转／内容提要太短）
+
+- **根因与修法（封面未满版、整册被缩放）**：本仓 `assets/css` 抄自《真空球》旧版，缺《启封》12 月加的两处：`assets/css/extra.css`（`table.nat th{white-space:normal}`、`pre{pre-wrap}`、`img{max-width:100%}` 等——宽表把版心撑破，Chrome 把整册缩到 0.93，封面跟着缩成 93%、正文字号 11.8→11.0）；`ereader.css` 缺 B5 封面规则（`@page :first{size:B5}`、176×250mm）。**已补齐**（拷入 `extra.css`；`ereader.css` 追加 4 行）。修后：封面覆盖 **1.00×1.00**（A4 与 B5 均满版）、正文字号 **11.8pt**；印刷版 386→**416 页**，电阅版 369→**618 页**。
+- **目录跳转（重复 id）**：前置「导论一.1」「怎么读二.1」「路线图四.1」用 `id="sec1-1"／"sec2-1"／"sec4-1"`，与第 1／2／4 章同 id；Chrome 命名目标取第一处 → 目录里 1.1／2.1／4.1 跳到前置。**已改**（`front_intro` sec1-* → `secI-*`；`front_howto` sec2-* → `secH-*`；`front_roadmap` sec4-1 → `secR-1`）；重建后重复 id 0 个，`1.1→p29`、`2.1→p40`、`4.1→p66` 正确。
+- **内容提要太短**：`source/book.json` 的 `abstract` 由 173 汉字改为 **879 汉字**、四段（问题与起点／骨架与四件事／结构与去处／纪律与不做什么），照《启封》口径（启封 677）；版面成 `abstract-page` 四段 `<p class="abp">`。
+- **链条重跑**：`build.sh` → `release.sh`（print 416 页 A4／ereader 618 页 B5）→ `publish_viz.py`（33 件）→ 印刷版 PDF 入 `作品集/研究纲领（4本）/`（8.2 MB）→ `registry.json` unpublished 说明页数改 416／618 → `make_catalog.py`（38 卡；结算显示「416 页 · 未发布」）→ release MANIFEST／SHA256SUMS 补回 `结算.html`（108 文件）。
+- **校验**：lint 0 error / 0 warn；validate.sh 通过；epub_audit ok。
+
 ## 2026-12-30　十九轮：工作台做成并投放；发布包；registry 草稿行；作品集同步
 
 - **工作台**：`assets/settlement-time-station.html`（942 KB；28 章／5 个沙盘／5 条裁决 F1–F5／卡片）；生成：`make_station.py` 的 BOOKS 加 `settlement-time`（`_series/tools/make_station.py`），`learn_labs.py` 加 `LABS["settlement-time"]`（桥③ tempo=a/b、桥⑤ u_c 阈值、桥② η 层数、桥④ δ 尖峰、[失配/耗散/容量/换序] 四选项）。
