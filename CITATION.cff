@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。"
+type: book
+title: "结算：主观时间的长度与厚度——低熵开放有限体的变分纲领 / Settlement: The Length and Thickness of Subjective Time: A Variational Program for Low-Entropy Open Finite Systems"
+abstract: >-
+  一本只给方向与边界的研究纲领：从一个低熵的开放有限体出发，用一条变分骨架自然导出对称性破缺、不对易、结算与主观时间，并把锚点密度、三层结构、动物弱元层梯度与人类相变、AI 缺基因层、短视频两时相、白噪音阻断深度沉浸、梦的节点密度、文学艺术分区展示全部挂回同一条生成链。物理时间本体悬置；信息熵为主变量，热力学熵与信息熵分开写。全书 C 级：模型值不是读数，结论强度不超过证据强度，每一条都可被否证。
+authors:
+  - family-names: "李"
+    given-names: "毅芃"
+    alias: "Li Yipeng"
+    email: "1610369302@qq.com"
+    affiliation: "独立研究者 / Independent Researcher"
+date-released: "2026-12-29"
+repository-code: "https://github.com/lyp0746/settlement-time"
+version: "2026-12-29"
+license: CC-BY-4.0
+keywords:
+  - 结算
+  - 主观时间
+  - 锚点密度
+  - 长度与厚度
+  - 低熵开放有限体
+  - 变分
+  - 对称性破缺
+  - 不对易
+  - 信息熵
+  - 三层
+  - 弱元层
+  - 相变
+  - 研究纲领

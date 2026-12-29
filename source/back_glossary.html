@@ -1,0 +1,49 @@
+<h2 class="chapter">术语表</h2>
+
+<p class="lead">本表按词条排，每条给一句话到三句的释义与首见章；它不管符号的写法（那是前置「术语与符号」的事），只管这个词在本卷里指什么。<b>凡释义与正文有冲突，以正文为准。</b>表中各项均为本卷的定义或口径，<b>（等级 C：定义表，不是读数表。）</b></p>
+
+<table class="nat">
+<caption class="cap"><b>表 6.1　术语表：术语／释义／首见章</b></caption>
+<thead><tr><th class="l">术语</th><th class="l">释义（一句话到三句）</th><th class="l">首见章</th></tr></thead><tbody>
+<tr><td class="l">低熵开放有限体</td><td class="l">本卷的唯一对象：开放（要设边界才收得住）、有限（带宽与容量有上限）、低熵（要持续排出熵输出才能维持）。三条撞在一起，撞出边界、选择、压缩。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">碰撞</td><td class="l">三个事实同时在场的那一次相撞；后果是三样必付的代价，各追回三项泛函的一项。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">边界选择（<i>π</i>）</td><td class="l">元层做的选择：哪些输入进来、以什么次序被调用、事件边界落在哪。追回 <b>[换序]</b> 与 <b>[容量]</b>。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">领域层（<i>x</i>）</td><td class="l">持有内部状态、码与先验的那一层；被外部输入改写，被调用时被重新索引。追回 <b>[失配]</b>。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">元层</td><td class="l">做边界、次序与调用控制的那一层，含递归：它可以作用于自身。它在时间轴上的投影叫注意层。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">基因层</td><td class="l">低熵开放体的不可逆约束：会累、会痛、会耗尽预算、有边界。追回 <b>[耗散]</b>；AI 缺的正是这一层。</td><td class="l">第 3 章</td></tr>
+<tr><td class="l">微观三层</td><td class="l">固化层（<i>τ</i><sub>慢</sub>：离线权重重整与先验固化）、调用层（<i>τ</i><sub>快</sub>：同一份 <i>x</i> 的子集被重新索引）、注意层（<i>π</i> 对事件边界的选择）。尺度分离 <i>τ</i><sub>慢</sub> ≫ <i>τ</i><sub>快</sub>。</td><td class="l">第 3 章</td></tr>
+<tr><td class="l">变分骨架（<i>ℱ</i>）</td><td class="l">三项之和：预测失配、熵输出、容量项，约束 <i>C</i> ≤ <i>K</i>。它不是新公设，是记账的结果；极值条件给方向，不给数值。</td><td class="l">第 1 章</td></tr>
+<tr><td class="l">对称破缺</td><td class="l">对称解要同时容纳 <i>M</i> 支，代价相加越过阈值，对称解在 <i>r</i> = 0 处失稳，极小解跳到一侧（桥①）。</td><td class="l">第 2 章</td></tr>
+<tr><td class="l">不对易</td><td class="l"><i>x</i> 与 <i>π</i> 共享同一份有限预算，两条次序走完结果不同；形式位置是交叉项 ∂²<i>ℱ</i>/∂<i>π</i>∂<i>x</i> ≠ 0。</td><td class="l">第 2 章</td></tr>
+<tr><td class="l">序差 Δ</td><td class="l">两条次序走完的终点差；抹平它不是不行，是要重付一次代价（滞回）。它不可抹平，所以只能串行结算。</td><td class="l">第 2 章</td></tr>
+<tr><td class="l">结算</td><td class="l">代价的串行累积，<i>S</i> = ∫<i>L</i> d<i>t</i>；「一笔一笔结完」不是习惯，是容量、耗散、换序三条一起给的唯一出路。</td><td class="l">第 3 章</td></tr>
+<tr><td class="l">主观时间（<i>T</i><sub>s</sub>）</td><td class="l">结算路径的单调读出，<i>T</i><sub>s</sub> = Φ(<i>S</i>)；Φ 具体形状未定，它不是物理时钟的读数。</td><td class="l">第 3 章</td></tr>
+<tr><td class="l">锚点</td><td class="l">一个多模态的联合索引：一段场景在若干通道上被一起钉住，任一通道的线索足以把整段拉回来。它不存「时长」。</td><td class="l">第 4 章</td></tr>
+<tr><td class="l">锚点密度（<i>a</i>）</td><td class="l"><i>a</i> = d<i>N</i>/d<i>t</i>：单位时间内被触发的事件边界／索引的密度。<b>有可操作化定义，读数 N/A。</b></td><td class="l">第 3 章</td></tr>
+<tr><td class="l">长度与厚度</td><td class="l">长度＝主观时长 <i>T</i><sub>s</sub>，厚度＝被钉住的场景数 <i>N</i>；两者同取 ∫<i>a</i> d<i>t</i>，只差一个未标定的常数。<b>常数未定，不许换算。</b></td><td class="l">第 3 章</td></tr>
+<tr><td class="l">思考</td><td class="l">内部生成：外部输入不变，重排 <i>π</i> 与 <i>x</i> 的内部一致性；占 <b>[容量]</b>，不降外部 <b>[失配]</b>。</td><td class="l">第 5 章</td></tr>
+<tr><td class="l">学习</td><td class="l">外部输入改写 <i>x</i>：降未来 <b>[失配]</b>，代价是当下的 <i>C</i>/<i>T</i>。判它发生，看以后同类输入上的失配降不降。</td><td class="l">第 5 章</td></tr>
+<tr><td class="l">折现</td><td class="l">三栏对不上：今天付、明天收、昨天已付。它只写时点结构，不写换算率（折现率未标定）。</td><td class="l">第 5 章</td></tr>
+<tr><td class="l">低调用窗口</td><td class="l">由 <i>τ</i><sub>慢</sub> ≫ <i>τ</i><sub>快</sub> 给出的一段空窗：先让离线重组走一段，再调；有边界（反馈与长间隔会削弱它）。</td><td class="l">第 5 章</td></tr>
+<tr><td class="l">可达性</td><td class="l">集中＝信息量大＝不可预测；弥散＝信息量低＝可预测。它是把事件按可预测程度分档的一个口径，不是读数。</td><td class="l">第 7 章</td></tr>
+<tr><td class="l">既视感</td><td class="l">熟悉感错配：不可预测未来信息；个体差异大。它落在 <b>[失配]</b> 一侧，与记忆参数关联有限。</td><td class="l">第 7 章</td></tr>
+<tr><td class="l">标记</td><td class="l">把内部状态与节律外化到环境、给未来留可检索锚点；文字只是标记的高密度形态。动植物也有标记。</td><td class="l">第 14 章</td></tr>
+<tr><td class="l">梦（节点密度／稀疏读出／δ 尖峰）</td><td class="l">离线期的一次稀疏读出：<i>β</i>·<i>Σ</i> 下调、<i>a</i> → 0、读出节点 <i>k</i> = <i>ρN</i>；情绪是一次 δ 尖峰 <i>A</i>(<i>t</i>) = <i>A</i><sub>0</sub>e<sup>−<i>t</i>/<i>τ</i><sub>d</sub></sup>。<b>梦不是时间加速。</b></td><td class="l">第 8 章</td></tr>
+<tr><td class="l">短视频两时相</td><td class="l">消费中 <i>a</i> 高、<i>b</i> 未跟上 → 变快；沉浸够长 → <i>b</i> 被抬平（劫持）；戒断后 <i>b</i> 来不及降 → 极慢难熬。</td><td class="l">第 9 章</td></tr>
+<tr><td class="l">校准基线（<i>b</i>）</td><td class="l">慢变量：ḃ = (<i>a</i> − <i>b</i>)/<i>τ</i><sub>b</sub>；读数看比值 <i>tempo</i> = <i>a</i>/<i>b</i>。被劫持的是参照位子，不是先验消失。</td><td class="l">第 9 章</td></tr>
+<tr><td class="l">白噪音「可归类度」（<i>u</i>）</td><td class="l"><i>u</i> = max<sub>j</sub> P(背景类 <i>j</i> | <i>e</i>)；边界成本 <i>c</i>(<i>u</i>) = (1 − <i>u</i>)<i>c</i><sub>max</sub>。白噪音不是打断，是不可识别 → 进不了「忽略外部」。</td><td class="l">第 10 章</td></tr>
+<tr><td class="l">语义降权</td><td class="l">背景声若能被先验归类，就只交节律与唤醒、不抢边界；能被语义降权的前提是可归类。<b>不是「一律有益」。</b></td><td class="l">第 11 章</td></tr>
+<tr><td class="l">外部节律锚</td><td class="l">固定作息、日照、进餐、活动等外部时间线索；恢复靠它把 <i>b</i> 重新校准。恢复时长无读数，不许承诺。</td><td class="l">第 12 章</td></tr>
+<tr><td class="l">弱元层梯度（<i>η</i>）</td><td class="l"><i>η</i> = <i>g</i><sub>rec</sub>/<i>g</i><sub>decay</sub>；<i>η</i> &lt; 1 时可达 <i>k</i> 阶按 <i>η</i><sup><i>k</i>−1</sup> 衰减，期望层数 1/(1 − <i>η</i>)。<b><i>η</i> 本身不是读数。</b></td><td class="l">第 13 章</td></tr>
+<tr><td class="l">人类相变</td><td class="l"><i>η</i> ≥ 1 时递归自持、期望层数发散，被有限预算截断成一条断层；断层不是「最高一格」，是非连续外推。</td><td class="l">第 15 章</td></tr>
+<tr><td class="l">AI 缺基因层</td><td class="l">AI 有领域层与架构性元层，但不是一个靠熵输出维持自己的低熵开放体，<i>β</i>·<i>Σ</i> 没有载体；结论是「没有人类式的主观时间」，不是「不能表示时间」。</td><td class="l">第 16 章</td></tr>
+<tr><td class="l">递归自我改进</td><td class="l">元层调用自身、把能力往上推的一路；结论落在「元层能追平、基因层不能」：<i>β</i>·<i>Σ</i> 的载体不在，追不平那一层。</td><td class="l">第 17 章</td></tr>
+<tr><td class="l">五桥</td><td class="l">把「这里还说不清」写成形状的形式化草稿：① 分岔 ② <i>η</i> ③ 慢基线 <i>b</i> ④ 离线与稀疏读出 ⑤ 可归类度。<b>全部 C 级草稿，参数未标定。</b></td><td class="l">第 23 章</td></tr>
+<tr><td class="l">最小模型 S1–S8</td><td class="l">八段玩具模拟，只给四类关系：符号方向、单调性、阈值的存在与分界、极限退化。<b>模型值不是读数。</b></td><td class="l">第 24 章</td></tr>
+<tr><td class="l">展示层</td><td class="l">把约束区显影的材料——作品、审美经验、读者报告、批评文字。它能挂到约束区上，不能证机制、不能出读数；等级上限 C。</td><td class="l">第 18 章</td></tr>
+<tr><td class="l">共识判据</td><td class="l">把一件作品的读法抬到「可议」所需的四条：跨语言跨文化跨时代独立出现；不是同一修辞的传播；有反例；稳定编码且不只在文学。<b>本卷四条全未过核验。</b></td><td class="l">第 18 章</td></tr>
+<tr><td class="l">三类反例（断链／限域／待核）</td><td class="l">断链：撤掉一段推导；限域：把话划窄；待核：指着某一处缺的读数。三类分量不同，不合成「有多大影响」。</td><td class="l">第 25 章</td></tr>
+<tr><td class="l">交棒</td><td class="l">到了悬置域（物理时间本体、痛与死的具身度规、非可编码的丰裕或纯物理的掀桌子）就停：<b>账本失效，交棒</b>；不写读数、不做结论。</td><td class="l">第 28 章</td></tr>
+<tr><td class="l">主观时间率的五项因子</td><td class="l">注意采样率 × 锚点密度 × 编码／检索效率 × 唤醒／情绪水平 × 先验预测误差。<b>方向式，不是测量</b>；五因子里只有锚点密度有可操作化，其余 N/A。</td><td class="l">第 3 章</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）：各条例义取自正文各章的定义处，首见章按主要展开的那一章记；<b>凡表内出现「N/A」处一律不记 0，凡出现「示意」处一律读「示意（C），模型值不是读数」</b>；本表不含任何读数。快照 2026-12-30。</div>

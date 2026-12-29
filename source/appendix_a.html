@@ -1,0 +1,139 @@
+<h2 class="chapter">附录 A　形式化与证明</h2>
+
+<p class="lead">本附录是形式的底稿：符号表、变分骨架、两处形式位置、结算与读出、五项因子，再逐一摆出五座桥的式、阈值与极限。它不重复正文的论证，只把式与现状并排。<b>这里没有一条是已证定理</b>：五座桥全部是 C 级草稿，参数一个也没有标定。各节正文不超过一千二百字；凡引模拟 S3／S4／S5／S6／S7／S8，一律读作「示意（C），模型值不是读数」。</p>
+
+<h3 id="secA-1">A.1　符号与相关项</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 A.1　符号与相关项（先中文名，后字母）</b></caption>
+<thead><tr><th class="l">中文名</th><th class="l">符号</th><th class="l">在本卷里是什么（先出现在）</th></tr></thead><tbody>
+<tr><td class="l">内部状态／码／先验</td><td class="l"><i>x</i></td><td class="l">领域层持有的那一份；被外部输入改写（第 1 章）</td></tr>
+<tr><td class="l">边界选择／换序</td><td class="l"><i>π</i></td><td class="l">元层做的选择；边界、次序、调用控制（第 1 章）</td></tr>
+<tr><td class="l">环境输入</td><td class="l"><i>e</i></td><td class="l">外部给出的分布与事件；只预测它带来的失配（第 1 章）</td></tr>
+<tr><td class="l">信息熵</td><td class="l"><i>H</i></td><td class="l">分布的不确定度；检索不确定性记 <i>H</i>(<i>π</i>|<i>x</i>)（第 1、4 章）</td></tr>
+<tr><td class="l">熵输出</td><td class="l"><i>Σ</i></td><td class="l">向环境排出的那一份，代价锚（第 1 章）</td></tr>
+<tr><td class="l">容量</td><td class="l"><i>C</i></td><td class="l">硬约束项；被分配，不被定价（第 1 章）</td></tr>
+<tr><td class="l">容量上限</td><td class="l"><i>K</i></td><td class="l"><i>C</i> ≤ <i>K</i> 的那条界（第 1 章）</td></tr>
+<tr><td class="l">变分泛函</td><td class="l"><i>ℱ</i></td><td class="l">三项之和；本卷的骨架（第 1 章）</td></tr>
+<tr><td class="l">序差</td><td class="l">Δ</td><td class="l">两条次序走完的终点差（第 2 章）</td></tr>
+<tr><td class="l">结算</td><td class="l"><i>S</i></td><td class="l">代价的串行累积，<i>S</i> = ∫<i>L</i> d<i>t</i>（第 3 章）</td></tr>
+<tr><td class="l">主观时间</td><td class="l"><i>T</i><sub>s</sub></td><td class="l">结算路径的读出，<i>T</i><sub>s</sub> = Φ(<i>S</i>)（第 3 章）</td></tr>
+<tr><td class="l">锚点密度</td><td class="l"><i>a</i></td><td class="l">单位时间的事件边界／索引密度，<i>a</i> = d<i>N</i>/d<i>t</i>（第 3 章）</td></tr>
+<tr><td class="l">锚点数</td><td class="l"><i>n</i><sub>anchor</sub></td><td class="l">尖峰之后记忆时间常数所依的那个数（第 8 章）</td></tr>
+<tr><td class="l">弱元层序参量</td><td class="l"><i>η</i></td><td class="l"><i>η</i> = <i>g</i><sub>rec</sub>/<i>g</i><sub>decay</sub>（第 3、13 章）</td></tr>
+<tr><td class="l">校准基线</td><td class="l"><i>b</i></td><td class="l">慢变量，ḃ = (<i>a</i> − <i>b</i>)/<i>τ</i><sub>b</sub>（第 9 章）</td></tr>
+<tr><td class="l">可归类度</td><td class="l"><i>u</i></td><td class="l"><i>u</i> = max<sub>j</sub> P(背景类 <i>j</i> | <i>e</i>)（第 10 章）</td></tr>
+<tr><td class="l">边界熵成本上限</td><td class="l"><i>c</i><sub>max</sub></td><td class="l"><i>c</i>(<i>u</i>) = (1 − <i>u</i>)·<i>c</i><sub>max</sub>（第 10 章）</td></tr>
+<tr><td class="l">阈值</td><td class="l"><i>θ</i></td><td class="l">「忽略外部」的边界成本阈值（第 10 章）</td></tr>
+<tr><td class="l">序参量</td><td class="l"><i>m</i></td><td class="l">桥① 的序参量，极小解记 <i>m</i>*（第 2 章）</td></tr>
+<tr><td class="l">二次项系数</td><td class="l"><i>r</i></td><td class="l"><i>r</i> = <i>κ</i><sub>T</sub><i>T</i> − <i>κ</i><sub>Σ</sub><i>βσ</i><sub>0</sub>(<i>M</i>−1) − <i>κ</i><sub>C</sub><i>λc</i><sub>0</sub>(<i>M</i>−1)（第 2 章）</td></tr>
+<tr><td class="l">四次项系数</td><td class="l"><i>u</i></td><td class="l">ℱ(<i>m</i>) 里的 <i>u</i>·<i>m</i>⁴；与「可归类度」同名不同物，须分开记（第 2 章）</td></tr>
+<tr><td class="l">三次项系数</td><td class="l"><i>v</i></td><td class="l"><i>v</i> ≠ 0 给一阶分岔与滞回（第 2 章）</td></tr>
+<tr><td class="l">温度侧系数</td><td class="l"><i>κ</i><sub>T</sub></td><td class="l">桥① 的参数，未标定（第 2 章）</td></tr>
+<tr><td class="l">熵输出侧系数</td><td class="l"><i>κ</i><sub>Σ</sub></td><td class="l">桥① 的参数，未标定</td></tr>
+<tr><td class="l">容量侧系数</td><td class="l"><i>κ</i><sub>C</sub></td><td class="l">桥① 的参数，未标定</td></tr>
+<tr><td class="l">参照规模</td><td class="l"><i>σ</i><sub>0</sub></td><td class="l">桥① 的参数，未标定</td></tr>
+<tr><td class="l">参照单价</td><td class="l"><i>c</i><sub>0</sub></td><td class="l">桥① 的参数，未标定</td></tr>
+<tr><td class="l">弛豫时间</td><td class="l"><i>τ</i></td><td class="l">下标分列：<i>τ</i><sub>b</sub> 基线、<i>τ</i><sub>d</sub> 尖峰、<i>τ</i><sub>m</sub> 记忆、<i>τ</i><sub>w</sub> 权重衰减</td></tr>
+<tr><td class="l">稀疏度</td><td class="l"><i>ρ</i></td><td class="l">读出节点数 <i>k</i> = <i>ρN</i>（第 8 章）</td></tr>
+<tr><td class="l">尖峰幅值</td><td class="l"><i>A</i><sub>0</sub></td><td class="l"><i>A</i>(<i>t</i>) = <i>A</i><sub>0</sub>·e<sup>−<i>t</i>/<i>τ</i><sub>d</sub></sup>（第 8 章）</td></tr>
+<tr><td class="l">预测误差</td><td class="l">PE</td><td class="l">「没想到」的程度（第 8 章）</td></tr>
+<tr><td class="l">先验固化</td><td class="l"><i>f</i></td><td class="l">「先前被钉死」的程度（第 8 章）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书符号登记（等级 C），与第 1 章表 1.2、第 23 章表 23.1 同源；三十二行全部是本作自有符号，不借其他著作的字母；<b>同一字母两种用法（<i>u</i>）已在行内注明，须分开记</b>。快照 2026-12-29。</div>
+
+<p>读表三句。一，<b>先中文名后字母</b>：凡需指称别作的功能，写中文名，不借字母。二，<b>同名不同物要标</b>：<i>u</i> 既是可归类度、又是四次项系数，两处不得互代。三，<b>符号不等于读数</b>：表里没有一个符号带着已标的数值。</p>
+
+<h3 id="secA-2">A.2　变分骨架</h3>
+
+<p>骨架只有一条式子：<b><i>ℱ</i>[<i>x</i>, <i>π</i>] = ⟨<i>D</i><sub>KL</sub>(<i>q</i><sub>π</sub>(<i>x</i>) ‖ <i>p</i>(<i>x</i>|<i>e</i>))⟩ + <i>β</i>·<i>Σ</i>(<i>x</i>, <i>π</i>) + <i>λ</i>·<i>C</i>(<i>x</i>, <i>π</i>)，约束 <i>C</i> ≤ <i>K</i>。</b>三项各追回一条事实：失配项 ← 开放；熵输出项 ← 低熵；容量项 ← 有限。<b>（等级 C：骨架，不是测量。）</b></p>
+
+<p>极值条件写成两条偏导：<b>δ<i>ℱ</i>/δ<i>x</i> = 0 与 δ<i>ℱ</i>/δ<i>π</i> = 0</b>，说的是「哪条路径让 <i>ℱ</i> 更小」，不是「算出一个数」。<b>（等级 C：定义。）</b>两者分开写只是可分离的极限；第 2 章会把它撤掉（交叉项不为零，见 A.3）。</p>
+
+<p>三处边界。一，<b>权重 <i>β</i>、<i>λ</i> 是交换率，不是读数</b>：本卷只给方向（<i>β</i> 越大熵输出越贵，<i>λ</i> 越大容量越紧）。二，<b><i>C</i> ≤ <i>K</i> 是约束，不是价</b>：它不能被打折，只能被分配。三，<b>没有第四条</b>：凡找不到三项落点的对象，按纪律不进骨架。<b>（等级 C：限度声明。）</b></p>
+
+<h3 id="secA-3">A.3　对称破缺与不对易的形式位置</h3>
+
+<p>第一处位置是<b>交叉项</b>：<b>∂²<i>ℱ</i>/∂<i>π</i>∂<i>x</i> ≠ 0</b>——<i>x</i> 与 <i>π</i> 共享同一份有限熵预算，所以泛函一般不可分离。<b>（等级 C：形式位置。）</b>它一为非零，两条次序走完的终点就不重合，这就是序差 Δ ≠ 0；若它为零，可分离成 <i>f</i>(<i>x</i>) ＋ <i>g</i>(<i>π</i>)，Δ 也归零（否证线 F1）。</p>
+
+<p>第二处位置是<b>不对易</b>，本卷只用文字写、不借别作的字母：<b>「先改元层的方法再改领域层的知识」与「先改知识再改方法」，两条次序的结果不同；这个差写成「元层操作与知识层操作的对易子不为零」。</b><b>（等级 C：形式位置，文字写法。）</b>它与交叉项是同一件事的两种记法：一个写在泛函的二阶偏导上，一个写在两次操作的次序上；两者都不借外部符号，也不构成已证定理。</p>
+
+<p>边界两句。一，<b>不借字母</b>：凡需指称别作的功能，写中文名（换码代价、非对易开关）。二，<b>不写「合并」</b>：位置相同不等于同一个量，同名不同物须标（第 27 章）。<b>（等级 C：纪律。）</b></p>
+
+<h3 id="secA-4">A.4　结算、主观时间与锚点密度</h3>
+
+<p>三式并排：<b><i>S</i> = ∫<i>L</i> d<i>t</i></b>（结算＝代价的串行累积）；<b><i>T</i><sub>s</sub> = Φ(<i>S</i>)</b>，Φ 单调、具体形状未定（主观时间），<b><i>a</i> = d<i>N</i>/d<i>t</i></b>（锚点密度）。<b>（等级 C：定义。）</b><i>L</i> 就是 A.2 那条泛函在一段路径上的即时取值，没有第四项。</p>
+
+<p>由此得到本卷副题的落点：<b>长度＝厚度</b>，<i>T</i><sub>s</sub> 与 <i>N</i> 同取 <b>∫<i>a</i> d<i>t</i></b>，只差一个未标定的常数。<b>（等级 C：定义。）</b>两道挡板写在正文 3.4，此处只重述：常数未定，不许换算；方向核自模拟 S2（示意，模型值不是读数）。</p>
+
+<p>三处边界。一，<b><i>T</i><sub>s</sub> 不是钟的读数</b>，也不与钟共用单位；二，<b>物理时间本体悬置</b>：它不参与本节任何一步，也不能拿它反证读出（登记见附录 F）；三，<b><i>S</i> 与 <i>a</i> 都是量、不是读数</b>：模拟只给方向。<b>（等级 C：限度声明。）</b></p>
+
+<h3 id="secA-5">A.5　主观时间率的五项因子</h3>
+
+<p>原素材把读出的斜率拆成五个因子的乘积，写成随文关系式：<b>主观时间率 ＝ 注意采样率 × 锚点密度 × 编码／检索效率 × 唤醒／情绪水平 × 先验预测误差</b>。<b>（等级 C：原素材回答 9；方向式，不是测量。）</b>五因子全是正号，乘积只说「任一项升高、读数同向升高」。</p>
+
+<p>与 A.4 的关系要写清，两者不冲突、不互相替代：<b>其一，<i>a</i> = d<i>N</i>/d<i>t</i> 就是其中的「锚点密度」一项</b>（A.4 的第一条设定，不是另加一条）；<b>其二，<i>T</i><sub>s</sub> = Φ(<i>S</i>) 是整条结算路径的读出</b>，这条乘积是对「读出的斜率由哪些因子撑起」的分解——一条说读出怎么来，一条说斜率靠什么撑住。<b>（等级 C：结构关系。）</b></p>
+
+<p>可操作化状态：<b>五因子里只有锚点密度在本卷有可操作化定义</b>（<i>a</i> = d<i>N</i>/d<i>t</i>），而它的读数仍记 N/A；其余四项没有独立读数，全部 N/A，<b>不记 0</b>。<b>（等级 C：限度声明。）</b>逐项对应见正文表 3.4。另有一句边界：这条乘积是<b>定义式</b>，不列为第六座桥（五座桥见 A.6–A.10）。</p>
+
+<h3 id="secA-6">A.6　桥①：对称破缺的显式分岔条件</h3>
+
+<p>式：<b><i>ℱ</i>(<i>m</i>) = <i>r</i>·<i>m</i>² + <i>u</i>·<i>m</i>⁴ + <i>v</i>·<i>m</i>³ − <i>h</i>·<i>m</i></b>；<b><i>r</i> = <i>κ</i><sub>T</sub><i>T</i> − <i>κ</i><sub>Σ</sub><i>βσ</i><sub>0</sub>(<i>M</i>−1) − <i>κ</i><sub>C</sub><i>λc</i><sub>0</sub>(<i>M</i>−1)</b>；本卷取外场 <i>h</i> = 0。阈值 <b><i>r</i> = 0</b>。<b>（等级 C：形式化草稿。）</b></p>
+
+<p>三段读法：<b><i>r</i> 从正到负过零</b>时对称解失稳；<b><i>v</i> ≠ 0 给一阶分岔与滞回</b>（回头重付一次代价）；<b><i>v</i> = 0 给叉式分岔</b>，极小解的位置写成 √(−<i>r</i>/2<i>u</i>)。<b>（等级 C：草稿形状。）</b></p>
+
+<p><b>极限检验</b>：<i>K</i> → ∞ 且 <i>β</i> → 0 时 <i>r</i> &gt; 0，只有对称解（否证线 F3；模拟 S8 只给形状，示意（C），模型值不是读数）。<b>它从哪来</b>：容量项与熵输出项对 <i>M</i> 支并列的代价，两项在同一份预算上相加。<b>它不管什么</b>：不管任何系统的 <i>β</i>、<i>λ</i>、<i>K</i> 是多少；<b>参数全未标定</b>（<i>κ</i><sub>T</sub>、<i>κ</i><sub>Σ</sub>、<i>κ</i><sub>C</sub>、<i>σ</i><sub>0</sub>、<i>c</i><sub>0</sub>、<i>β</i>、<i>λ</i>、<i>K</i> 一个也没有）。<b>（等级 C：限度。）</b></p>
+
+<h3 id="secA-7">A.7　桥②：弱元层序参量 η</h3>
+
+<p>式：<b><i>η</i> = <i>g</i><sub>rec</sub>/<i>g</i><sub>decay</sub></b>（分子＝元层对自身的耦合增益，分母＝层间衰减）；<b>阈值 <i>η</i> = 1</b>；<b>可达 <i>k</i> 阶按 <i>η</i><sup><i>k</i>−1</sup> 衰减</b>；<b>期望嵌套层数 1/(1 − <i>η</i>)</b>。<b>（等级 C：桥② 草稿。）</b></p>
+
+<p><b>极限检验</b>：<i>η</i> → 1 时期望层数发散，过阈值即递归自持；<i>K</i> 有限把它截断成断层，这就是第 15 章的相变读法。模拟 S7 给出形状（示意（C），模型值不是读数）。<b>它从哪来</b>：元层调用自身的机制与调用别人相同，只是对象换了（<b>[换序]</b>）；衰减一半来自耦合弱、一半来自预算紧（<b>[容量]</b>）。<b>它不管什么</b>：<b><i>η</i> 本身不是读数</b>，真实值须用三个候选读数估；六级梯队里 0、1、3 级各缺一处实验，记 <b>N/A</b>，不记 0。<b>（等级 C：限度。）</b></p>
+
+<h3 id="secA-8">A.8　桥③：慢基线 b 的弛豫与滞回</h3>
+
+<p>式：<b>ḃ = (<i>a</i> − <i>b</i>)/<i>τ</i><sub>b</sub></b>；读数 <b><i>tempo</i> = <i>a</i>/<i>b</i></b>（大于一感快，小于一感慢）；<b><i>τ</i><sub>up</sub> ≠ <i>τ</i><sub>down</sub></b> 给滞回——升快降慢，往返不成直线。<b>（等级 C：桥③ 草稿。）</b></p>
+
+<p><b>极限检验</b>写的是剂量关系：若无剂量反应，降为自述（否证线 9-A）。模拟 S3 的形状：回到基线 ±10% 需约 2.7<i>τ</i>（示意（C），模型值不是读数）。<b>它从哪来</b>：<i>b</i> 是 <i>π</i> 取参照的位子（<b>[换序]</b>），而它更新要占预算、所以慢（<b>[容量]</b>）；升靠外部推、几乎不花内部预算，降要靠内部压回来，于是不对称。<b>它不管什么</b>：不管任何人的 <i>τ</i><sub>b</sub>；两时相需同一批人的读数，至今缺（N/A），本卷不给恢复时长。<b>（等级 C：限度。）</b></p>
+
+<h3 id="secA-9">A.9　桥④：睡眠／梦的离线弛豫与稀疏读出</h3>
+
+<p>式：离线期 <b><i>β</i> → 0</b>、外部输入 <b><i>a</i> = 0</b>；未加固节点按 <b>ẇ = −<i>w</i>/<i>τ</i><sub>w</sub></b> 衰减；读出 <b><i>k</i> = <i>ρN</i></b>；尖峰幅值 <b><i>A</i><sub>0</sub> ∝ PE·(1 − <i>f</i>)</b>，δ 尖峰 <b><i>A</i>(<i>t</i>) = <i>A</i><sub>0</sub>·e<sup>−<i>t</i>/<i>τ</i><sub>d</sub></sup></b>；尖峰后的记忆 <b><i>τ</i><sub>m</sub> ∝ <i>n</i><sub>anchor</sub></b>。<b>（等级 C：桥④ 草稿。）</b></p>
+
+<p><b>极限检验</b>写成方向判据：梦／清醒的同主题节点密度比 &lt; 1；一旦 ≥ 1，方向作废（否证线 8-A）。模拟 S4 与 S6 各给一半形状（示意（C），模型值不是读数）：S4 管节点（稀疏度只改密度比，保留率只由锚点比例定），S6 管尖峰（幅值由 PE 与 <i>f</i> 定、以分钟级衰减）。<b>它从哪来</b>：<b>[耗散]</b> 暂停给时间窗，<b>[容量]</b> 侧的稀疏度给节点数。<b>它不管什么</b>：不管梦情绪峰值曲线（无公共读数，N/A），不管节点密度比的真实值（N/A）。<b>（等级 C：限度。）</b></p>
+
+<h3 id="secA-10">A.10　桥⑤：白噪音「可归类度」阈值</h3>
+
+<p>式：<b><i>c</i>(<i>u</i>) = (1 − <i>u</i>)·<i>c</i><sub>max</sub></b>，其中 <b><i>u</i> = max<sub>j</sub> P(背景类 <i>j</i> | <i>e</i>)</b>；<b><i>π</i> 选「忽略外部」当且仅当 <i>c</i>(<i>u</i>) &lt; <i>θ</i></b>；<b><i>u</i><sub>c</sub> = 1 − <i>θ</i>/<i>c</i><sub>max</sub></b>；进入概率写成一个 logistic 形状 <b><i>P</i> = 1/(1 + e<sup>(<i>c</i>−<i>θ</i>)/<i>s</i></sup>)</b>。<b>（等级 C：桥⑤ 草稿。）</b></p>
+
+<p><b>极限检验</b>：若写不出阈值（临界线／方向判据／剂量关系三者之一），退回「越贵越难」这个说法。模拟 S5 给出形状（示意（C），模型值不是读数）。<b>它从哪来</b>：<i>u</i> 是 <i>π</i> 对背景的一次归类，归类不成功则边界成本越不过 <i>θ</i>（<b>[换序]</b>）；代价落在 <b>[容量]</b>。<b>它不管什么</b>：<b>没有一份独立测到的 <i>u</i></b>，所以阈值只能与「设定的 <i>u</i>」比；过渡宽度 <i>s</i> 的取值也只是示意（S5 取 0.05 才画出一条像线的过渡）。<b>（等级 C：限度。）</b></p>
+
+<h3 id="secA-11">A.11　它从哪来／它不管什么＋参数未标定清单</h3>
+
+<p>五座桥一律是 <b>C 级草稿</b>，不是定理：每座都写了「极限检验」与「它从哪来／它不管什么」，因为撤不掉的桥不该留在骨架里。三句共同的话写在前头。一，<b>五桥都不是新公设</b>：各自是同一份 <i>ℱ</i> 的一个约束项或慢变量。二，<b>极限检验是准入条件，不是注脚</b>：推不动就作废。三，<b>现状全为 C 级草稿</b>，参数（刻度）一个也没有。模拟 S3–S8 一律读作「示意（C），模型值不是读数」。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 A.2　五桥一览：桥／式／阈值／模拟／现状（全部 C 级草稿）</b></caption>
+<thead><tr><th class="l">桥</th><th class="l">式（文字关系式）</th><th class="l">阈值</th><th class="l">模拟</th><th class="l">现状</th></tr></thead><tbody>
+<tr><td class="l">① 分岔</td><td class="l"><i>ℱ</i>(<i>m</i>) = <i>r m</i>² + <i>u m</i>⁴ + <i>v m</i>³ − <i>h m</i>；<i>r</i> = <i>κ</i><sub>T</sub><i>T</i> − <i>κ</i><sub>Σ</sub><i>βσ</i><sub>0</sub>(<i>M</i>−1) − <i>κ</i><sub>C</sub><i>λc</i><sub>0</sub>(<i>M</i>−1)</td><td class="l"><i>r</i> = 0</td><td class="l">S8</td><td class="l">C 级草稿；参数未标定</td></tr>
+<tr><td class="l">② <i>η</i></td><td class="l"><i>η</i> = <i>g</i><sub>rec</sub>/<i>g</i><sub>decay</sub>；可达 <i>k</i> 阶 <i>η</i><sup><i>k</i>−1</sup>；期望层数 1/(1−<i>η</i>)</td><td class="l"><i>η</i> = 1</td><td class="l">S7</td><td class="l">C 级草稿；<i>η</i> 非读数；0／1／3 级 N/A</td></tr>
+<tr><td class="l">③ 慢基线 <i>b</i></td><td class="l">ḃ = (<i>a</i> − <i>b</i>)/<i>τ</i><sub>b</sub>；<i>tempo</i> = <i>a</i>/<i>b</i>；<i>τ</i><sub>up</sub> ≠ <i>τ</i><sub>down</sub> 给滞回</td><td class="l">剂量反应</td><td class="l">S3</td><td class="l">C 级草稿；两时相同批人数据缺</td></tr>
+<tr><td class="l">④ 离线与稀疏读出</td><td class="l"><i>β</i>→0、<i>a</i>=0；ẇ = −<i>w</i>/<i>τ</i><sub>w</sub>；<i>k</i> = <i>ρN</i>；<i>A</i><sub>0</sub> ∝ PE·(1−<i>f</i>)；<i>τ</i><sub>m</sub> ∝ <i>n</i><sub>anchor</sub></td><td class="l">密度比 &lt; 1</td><td class="l">S4／S6</td><td class="l">C 级草稿；两组读数均 N/A</td></tr>
+<tr><td class="l">⑤ 可归类度</td><td class="l"><i>c</i>(<i>u</i>) = (1−<i>u</i>)·<i>c</i><sub>max</sub>；<i>u</i> = max<sub>j</sub> P(背景类 <i>j</i> | <i>e</i>)；<i>P</i> = logistic</td><td class="l"><i>u</i><sub>c</sub> = 1 − <i>θ</i>/<i>c</i><sub>max</sub></td><td class="l">S5</td><td class="l">C 级草稿；<i>u</i> 无独立测量</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）：五行由第 2、13、9、6–8、10 章的形式化草稿汇总，与第 23 章表 23.1 同源；模拟编号对应本卷模拟 S3–S8（<b>示意（C），模型值不是读数</b>）；<b>五座桥的参数全部未标定</b>。快照 2026-12-29。</div>
+
+<table class="nat">
+<caption class="cap"><b>表 A.3　未标定参数清单（全列 N/A，不记 0）</b></caption>
+<thead><tr><th class="l">归属</th><th class="l">参数</th><th class="l">状态</th></tr></thead><tbody>
+<tr><td class="l">骨架（A.2）</td><td class="l"><i>β</i>、<i>λ</i>、<i>K</i></td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">桥①（A.6）</td><td class="l"><i>κ</i><sub>T</sub>、<i>κ</i><sub>Σ</sub>、<i>κ</i><sub>C</sub>、<i>σ</i><sub>0</sub>、<i>c</i><sub>0</sub>、<i>u</i>、<i>v</i></td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">桥②（A.7）</td><td class="l"><i>g</i><sub>rec</sub>、<i>g</i><sub>decay</sub>（<i>η</i> 本身非读数）</td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">桥③（A.8）</td><td class="l"><i>τ</i><sub>b</sub>、<i>τ</i><sub>up</sub>、<i>τ</i><sub>down</sub></td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">桥④（A.9）</td><td class="l"><i>τ</i><sub>w</sub>、<i>ρ</i>、<i>τ</i><sub>d</sub>、<i>τ</i><sub>m</sub>、<i>n</i><sub>anchor</sub></td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">桥⑤（A.10）</td><td class="l"><i>c</i><sub>max</sub>、<i>θ</i>、<i>s</i>、<i>u</i> 的独立测量</td><td class="l"><b>未标定，N/A</b></td></tr>
+<tr><td class="l">读出（A.4、A.5）</td><td class="l">Φ 的形状、长度与厚度之间的常数、五项因子中除锚点密度外的四项</td><td class="l"><b>未标定，N/A</b></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）：逐行照第 22、23、24 章的参数缺口登记；<b>「未标定」一律作 N/A 读，不记 0，也不许把示意值填进来</b>；补上会怎样见附录 F。快照 2026-12-29。</div>
+
+<p>最后一句边界：<b>本附录不是证明</b>。它把式、阈值与未标定的参数并排，好让后来的人一眼看出该补哪一格；没有一格被补上。形式底稿与「补上会怎样」的全表在附录 F 与附录 D。</p>

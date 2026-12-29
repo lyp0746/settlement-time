@@ -1,0 +1,82 @@
+<h2 class="chapter">附录 B　数据与复现</h2>
+
+<p class="lead">本附录写清本仓有什么数据、这些数据能核到哪一步、模拟只算什么，以及复算的命令与公开资源线索。一句话总纲：<b>本卷没有自采读数</b>，仓里存的是文献登记（P1）、梯队与接口登记、以及未核数字的台账；模拟 S1–S8 的产出<b>是示意，不是读数</b>。各节正文不超过一千二百字。</p>
+
+<h3 id="secB-1">B.1　本仓数据文件</h3>
+
+<table class="nat">
+<caption class="cap"><b>表 B.1　本仓数据文件：内容、字段与状态</b></caption>
+<thead><tr><th class="l">文件</th><th class="l">内容</th><th class="l">字段（要点）</th><th class="l">状态</th></tr></thead><tbody>
+<tr><td class="l">claims.csv（28 行）</td><td class="l">全书主张台账：每行一条主张与其定位</td><td class="l">id／claim／level／locus／prediction／falsifier／grade</td><td class="l">C 为主；等级逐行标</td></tr>
+<tr><td class="l">p1_literature.csv（60 行）</td><td class="l">既有研究（P1）登记：题录、样本量、方向与等级</td><td class="l">group／citation／year／doi／n／effect／data_or_conclusion／grade／use</td><td class="l">B 多、C 若干；N/A 照登</td></tr>
+<tr><td class="l">animal_meta_ladder.csv（6 行）</td><td class="l">六级梯队：类群、口径、文献锚点与等级</td><td class="l">level／taxon／note／grade／evidence／evidence_note／evidence_grade</td><td class="l">C 构造口径；三处 N/A</td></tr>
+<tr><td class="l">interface_map.csv（11 行）</td><td class="l">与别本并排的接口：本作词、对方、对方词、边界注</td><td class="l">own_term／interface_to／interface_term／boundary_note</td><td class="l">照录；不借字母</td></tr>
+<tr><td class="l">unverified_numbers.csv（19 行）</td><td class="l">未核数字台账：原素材回合、状态与注</td><td class="l">id／group／value／source／status／note</td><td class="l">已核／未核／作废逐行标；<b>未核者按 N/A 读</b></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本仓 data/ 目录实测（行数由文件行数减表头得出）；等级与状态照原表登记，未改一字；<b>行数不是读数，是台账条目数</b>。快照 2026-12-29。</div>
+
+<p>读表一句：<b>五个文件里没有一栏叫「读数」。</b>它们的用处是让每一条主张、每一份文献、每一处缺口都能被指到一行；把行数当样本量，就是本卷最忌讳的那种误读。<b>（等级 C：记法。）</b></p>
+
+<h3 id="secB-2">B.2　既有研究（P1）的原则</h3>
+
+<p>来源优先级只有三层，逐条可查：<b>P1 既有研究优先</b>（题录 → 摘要 → 全文）；<b>P2 自建最小模拟</b>（无实验条件时的替代）；<b>不做人类实验</b>，个人长期观察只作单样本 L5。<b>（等级 C：协议。）</b></p>
+
+<p>升级规则写死：<b>能核到摘要或全文，才按 B 读；核不到写 N/A；预印本按 C；会议扩展摘要按 C/B−；二手引用按 C。</b><b>（等级 C：规则。）</b>反过来不许做的事也写死：不拿摘要里的数字去推没读到的全文；不把预印本当已发表；不把二手当一手的证据。</p>
+
+<p>两处边界。一，<b>只借方向，不借数值</b>：B 级文献的方向可以用，效应量不进本卷结论（第 24 章的分栏纪律）。二，<b>外部研究只作可错、弱权重的校准源</b>，不作裁决层（协议条见附录 C.6）。<b>（等级 C：纪律。）</b></p>
+
+<h3 id="secB-3">B.3　自建模拟（S1–S8）的规则与一览</h3>
+
+<p>三条规则：一，<b>参数、扫描与种子写死</b>，换参数须重跑并改记；二，<b>输出只作方向性</b>（符号、单调、阈值存在、极限退化）；三，<b>模型值不是读数</b>，凡引用必带「示意（C），模型值不是读数」。<b>（等级 C：规则。）</b>八段彼此不互相校核。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 B.2　S1–S8 一览：算什么、能判什么、不能判什么</b></caption>
+<thead><tr><th class="l">编号</th><th class="l">算什么</th><th class="l">能判什么</th><th class="l">不能判什么</th></tr></thead><tbody>
+<tr><td class="l">S1</td><td class="l">两序之差随耦合变化</td><td class="l">可分离则差为零；耦合为正则差为正、单调</td><td class="l">真实系统的耦合是多少</td></tr>
+<tr><td class="l">S2</td><td class="l">事件率与相对读数的关系</td><td class="l">密度与读数同向单调</td><td class="l">比例（比例是设定）</td></tr>
+<tr><td class="l">S3</td><td class="l">慢基线的三时相弛豫</td><td class="l">两时相方向；恢复长于一个时间常数</td><td class="l">任何人的 <i>τ</i></td></tr>
+<tr><td class="l">S4</td><td class="l">稀疏读出与锚点保留</td><td class="l">稀疏度管密度比、锚点管保留</td><td class="l">梦／清醒密度比的真实值（N/A）</td></tr>
+<tr><td class="l">S5</td><td class="l">可归类度与进入概率</td><td class="l">阈值存在；单调</td><td class="l">阈值的真实位置</td></tr>
+<tr><td class="l">S6</td><td class="l">δ 尖峰的四情形</td><td class="l">幅值由 PE 与 <i>f</i> 定；尖峰窄；留下的由锚点数定</td><td class="l">峰值—时间曲线（无公共读数）</td></tr>
+<tr><td class="l">S7</td><td class="l"><i>η</i> 与可达层数</td><td class="l"><i>η</i> &lt; 1 几何衰减；<i>η</i> → 1 发散</td><td class="l">任何物种的 <i>η</i>（<i>η</i> 非读数）</td></tr>
+<tr><td class="l">S8</td><td class="l">分岔阈值</td><td class="l">阈值存在；<i>β</i> 升则 <i>r</i> 降</td><td class="l">任何系统的 <i>β</i><sub>c</sub></td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本卷模拟 S1–S8（<b>示意（等级 C），模型值不是读数</b>）：本表只记「算什么／能判什么／不能判什么」，临界数与扫描值一律不在此重录（逐段见第 24 章与运行记录）；<b>本表与任何已核文献数字不同栏</b>。快照 2026-12-29。</div>
+
+<h3 id="secB-4">B.4　复算命令</h3>
+
+<p>三条命令，都在本仓根下跑：</p>
+<ul>
+<li>模拟：<code>python analysis/sim_settlement.py</code>（输出 S1–S8 的示意值）</li>
+<li>门禁：<code>bash scripts/validate.sh</code>（源文件与 JSON 校验、禁词检查、数据表校验、分析脚本可运行）</li>
+<li>校阅：<code>python _series/lint/lint.py --item settlement-time</code>（系列校阅器，单件）</li>
+</ul>
+<p>三条命令的验收线：模拟跑得通、禁词 0、校阅 error 0 / warn 0。<b>（等级 C：程序。）</b>复算改的是示意值，不是任何读数；若某次重跑出的形状与本章所引相反，按纪律记缺口、改假说，不改读数。</p>
+
+<h3 id="secB-5">B.5　公开资源线索（G3）</h3>
+
+<p>原素材在回答 16 给了一组公开资源线索。逐条写清「是什么／能核什么／现在有没有取到」，<b>六条全部是线索，不是已取数据</b>。<b>（等级 C：原素材回答 16。）</b></p>
+
+<table class="nat">
+<caption class="cap"><b>表 B.3　公开资源线索：是什么、能核什么、现在取到没有</b></caption>
+<thead><tr><th class="l">线索</th><th class="l">是什么</th><th class="l">能核什么</th><th class="l">现在取到没有</th></tr></thead><tbody>
+<tr><td class="l">Dream Database Corpus</td><td class="l">梦报告语料</td><td class="l">场景切换与主题分布的可数项</td><td class="l"><b>N/A</b>（未取）</td></tr>
+<tr><td class="l">睡眠生理公开数据集</td><td class="l">多导生理记录</td><td class="l">离线期的生理指标与分期</td><td class="l"><b>N/A</b>（未取）</td></tr>
+<tr><td class="l">NLP 语义分割密度</td><td class="l">对文本做事件切分的自动工具</td><td class="l">边界密度的文本侧估计</td><td class="l"><b>N/A</b>（未取）</td></tr>
+<tr><td class="l">清醒梦计时实验数据</td><td class="l">清醒梦内的计数与任务计时</td><td class="l">梦内计时与清醒的可比性</td><td class="l"><b>N/A</b>（未取）</td></tr>
+<tr><td class="l">梦场景切换统计</td><td class="l">梦报告的切换频率统计</td><td class="l">节点密度比的分子一侧</td><td class="l"><b>N/A</b>（未取）</td></tr>
+<tr><td class="l">图式网络边密度</td><td class="l">语义／图式网络的连接密度</td><td class="l">连接密度（与节点密度分开数）</td><td class="l"><b>N/A</b>（未取）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>六条线索均取自原素材回答 16 的名称与用途；<b>本卷一条也没有取到，第四栏全为 N/A，不记 0</b>；线索只给「去哪儿找」，不给任何数字。快照 2026-12-29。</div>
+
+<h3 id="secB-6">B.6　节点密度比的操作化（G7）</h3>
+
+<p>原素材给的写法是一句话：<b>梦中的场景切换频率 ÷ 清醒同主题的有意义事件频率</b>；两侧要同主题，分母数「有意义事件」而不是任意事件。<b>（等级 C：原素材回答 14；操作化定义，尚无读数。）</b></p>
+
+<p>三条写死。一，<b>这个比与「感觉像过了很久」的评分相关</b>——是相关，不是因果，也不是读数。二，<b>不要用时间比</b>：把梦内时长除以清醒时长不是这个量；这条禁忌与第 8 章挡「梦是时间加速」是同一处。三，<b>现状 N/A</b>：无现成公共读数，本卷只有模拟 S4 的方向（示意（C），模型值不是读数）。<b>（等级 C：限度声明。）</b>逐项对照见正文表 8.4。</p>
+
+<h3 id="secB-7">B.7　快照日与原始快照位置</h3>
+
+<p>本卷两处快照日：<b>2026-12-29</b>（正文、数据与文献登记的核对日）与 <b>2026-12-30</b>（本附录与分流清单定稿日）。<b>（等级 C：登记。）</b></p>
+
+<p>原始快照位置写「本仓」，不写别处：正文在<b>本仓 source/</b>，数据与台账在<b>本仓 data/</b>，模拟与复算脚本在<b>本仓 analysis/</b>。三处同源：正文引的每一行，都能在这三处之一找到出处。快照日一过，正文与数据不再随新文献改动；要改，须走新一轮核验（第 28 章）。</p>

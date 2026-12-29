@@ -1,0 +1,60 @@
+<h2 class="chapter">术语与符号</h2>
+
+<p class="lead">本页是<b>符号与写法约定</b>：一个符号只有一个所指；跨书同名不互读；看到上标与下标，说明这里有两个所指。<b>完整词条的解释与首见章见后置「术语表」</b>（表 6.1），此处只管「怎么写、状态是什么」。状态分三类：<b>定义</b>（本卷立的设定）、<b>约束</b>（硬上限，不可打折）、<b>参数</b>（未标定，记 N/A）；凡取示意值者签「示意（C），模型值不是读数」。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 3.1　符号、定义与状态（先中文名，后字母）</b></caption>
+<thead><tr><th class="l">符号</th><th class="l">中文名</th><th class="l">定义（一句话）</th><th class="l">状态</th></tr></thead><tbody>
+<tr><td class="l"><i>x</i></td><td class="l">内部状态／码／先验</td><td class="l">领域层持有的那一份，被外部输入改写</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>π</i></td><td class="l">边界选择／换序</td><td class="l">元层做的选择：边界、次序、调用控制</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>e</i></td><td class="l">环境输入</td><td class="l">外部给出的分布与事件</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>H</i></td><td class="l">信息熵</td><td class="l">分布的不确定度；检索不确定性记 <i>H</i>(<i>π</i>|<i>x</i>)</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>Σ</i></td><td class="l">熵输出</td><td class="l">向环境排出的那一份，代价锚</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>C</i></td><td class="l">容量</td><td class="l">硬约束项；只被分配，不被定价</td><td class="l">约束</td></tr>
+<tr><td class="l"><i>K</i></td><td class="l">容量上限</td><td class="l"><i>C</i> ≤ <i>K</i> 的那条界</td><td class="l">约束</td></tr>
+<tr><td class="l"><i>ℱ</i></td><td class="l">变分泛函</td><td class="l">失配＋熵输出＋容量三项之和；本卷的骨架</td><td class="l">定义</td></tr>
+<tr><td class="l">Δ</td><td class="l">序差</td><td class="l">两条次序走完后的终点差</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>S</i></td><td class="l">结算</td><td class="l">代价的串行累积，<i>S</i> = ∫<i>L</i> d<i>t</i></td><td class="l">定义</td></tr>
+<tr><td class="l"><i>T</i><sub>s</sub></td><td class="l">主观时间</td><td class="l">结算路径的单调读出，<i>T</i><sub>s</sub> = Φ(<i>S</i>)</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>a</i></td><td class="l">锚点密度</td><td class="l"><i>a</i> = d<i>N</i>/d<i>t</i>；长度与厚度同取 ∫<i>a</i> d<i>t</i></td><td class="l">定义</td></tr>
+<tr><td class="l"><i>β</i></td><td class="l">熵输出权重</td><td class="l">交换率；越大则熵输出越贵</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>λ</i></td><td class="l">容量权重</td><td class="l">交换率；越大则容量越紧</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>η</i></td><td class="l">弱元层序参量</td><td class="l"><i>η</i> = <i>g</i><sub>rec</sub>/<i>g</i><sub>decay</sub>；阈值 <i>η</i> = 1</td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>g</i><sub>rec</sub></td><td class="l">递归耦合增益</td><td class="l">元层对自身的耦合；作用于同一份预算</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>g</i><sub>decay</sub></td><td class="l">层间衰减</td><td class="l">跨一层衰减掉多少</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>b</i></td><td class="l">校准基线</td><td class="l">慢变量，ḃ = (<i>a</i> − <i>b</i>)/<i>τ</i><sub>b</sub></td><td class="l">定义</td></tr>
+<tr><td class="l"><i>tempo</i></td><td class="l">相对读数</td><td class="l"><i>tempo</i> = <i>a</i>/<i>b</i>；大于一感快，小于一感慢</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>u</i></td><td class="l">可归类度</td><td class="l"><i>u</i> = max<sub>j</sub> P(背景类 <i>j</i> | <i>e</i>)</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>c</i><sub>max</sub></td><td class="l">边界熵成本上限</td><td class="l"><i>c</i>(<i>u</i>) = (1 − <i>u</i>)·<i>c</i><sub>max</sub></td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>θ</i></td><td class="l">阈值</td><td class="l">「忽略外部」的边界成本阈值</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>m</i></td><td class="l">序参量</td><td class="l">桥① 的序参量；极小解记 <i>m</i>*</td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>r</i></td><td class="l">二次项系数</td><td class="l"><i>r</i> = <i>κ</i><sub>T</sub><i>T</i> − <i>κ</i><sub>Σ</sub><i>βσ</i><sub>0</sub>(<i>M</i>−1) − <i>κ</i><sub>C</sub><i>λc</i><sub>0</sub>(<i>M</i>−1)；阈值 <i>r</i> = 0</td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>v</i></td><td class="l">三次项系数</td><td class="l"><i>v</i> ≠ 0 给一阶分岔与滞回</td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>κ</i><sub>T</sub></td><td class="l">温度侧系数</td><td class="l">桥① 的参数</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>κ</i><sub>Σ</sub></td><td class="l">熵输出侧系数</td><td class="l">桥① 的参数</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>κ</i><sub>C</sub></td><td class="l">容量侧系数</td><td class="l">桥① 的参数</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>σ</i><sub>0</sub></td><td class="l">参照规模</td><td class="l">桥① 的参数</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>c</i><sub>0</sub></td><td class="l">参照单价</td><td class="l">桥① 的参数</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>τ</i></td><td class="l">弛豫时间</td><td class="l">下标分列：<i>τ</i><sub>b</sub> 基线／<i>τ</i><sub>d</sub> 尖峰／<i>τ</i><sub>m</sub> 记忆／<i>τ</i><sub>w</sub> 权重</td><td class="l">参数（未标定）</td></tr>
+<tr><td class="l"><i>ρ</i></td><td class="l">稀疏度</td><td class="l">读出节点数与全库之比，<i>k</i> = <i>ρN</i></td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>A</i><sub>0</sub></td><td class="l">尖峰幅值</td><td class="l"><i>A</i><sub>0</sub> ∝ PE·(1 − <i>f</i>)；<i>A</i>(<i>t</i>) = <i>A</i><sub>0</sub>e<sup>−<i>t</i>/<i>τ</i><sub>d</sub></sup></td><td class="l">示意（C）</td></tr>
+<tr><td class="l">PE</td><td class="l">预测误差</td><td class="l">「没想到」的程度</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>f</i></td><td class="l">先验固化</td><td class="l">「先前被钉死」的程度</td><td class="l">定义</td></tr>
+<tr><td class="l"><i>n</i><sub>anchor</sub></td><td class="l">锚点数</td><td class="l">尖峰之后记忆的时间常数所依的那个数</td><td class="l">示意（C）</td></tr>
+<tr><td class="l"><i>u</i>（另用）</td><td class="l">四次项系数</td><td class="l"><i>ℱ</i>(<i>m</i>) 里的 <i>u</i>·<i>m</i>⁴；与「可归类度」同名不同物，须分开记</td><td class="l">示意（C）</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）：逐行与附录 A 表 A.1、第 1 章表 1.2 同源；状态一栏分「定义／约束／参数（未标定）／示意（C）」四类，<b>参数一律记 N/A，不记 0</b>；同一字母两种用法（<i>u</i>）已在末行注明。快照 2026-12-30。</div>
+
+<table class="nat">
+<caption class="cap"><b>表 3.2　术语的中英对照（只给译名，不给别的定义）</b></caption>
+<thead><tr><th class="l">中文</th><th class="l">English</th></tr></thead><tbody>
+<tr><td class="l">低熵开放有限体</td><td class="l">low-entropy open finite system</td></tr>
+<tr><td class="l">结算</td><td class="l">settlement</td></tr>
+<tr><td class="l">主观时间</td><td class="l">subjective time</td></tr>
+<tr><td class="l">锚点</td><td class="l">anchor</td></tr>
+<tr><td class="l">不对易</td><td class="l">non-commutativity</td></tr>
+<tr><td class="l">弱元层</td><td class="l">weak meta-level</td></tr>
+</tbody></table>
+<div class="datasrc"><b>数据来源：</b>本表为本书构造（等级 C）：六个译名只作对照用，不作术语学定名，也不借外部学派的用法。快照 2026-12-30。</div>
+
+<p>两处约定要写清。一，<b>上标与下标是两回事</b>：<i>T</i><sub>s</sub> 的下标 s 指「主观」，<i>κ</i><sub>T</sub> 的下标 T 指「温度／消耗侧」，不可互换。二，<b>本页与后置「术语表」的分工</b>：此处是符号与写法约定（怎么写、什么状态），术语表是按词条的完整解释与首见章（怎么讲、在哪一章第一次展开）。<b>（等级 C：记法。）</b></p>
