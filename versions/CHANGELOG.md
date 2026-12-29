@@ -5,7 +5,7 @@
 - **`CITATION.cff`**：加 `repository-code`（无 DOI 字段，未发布）。
 - **`校对清单.md`**：发布前本仓准备打勾；待办改为「GitHub 远端创建」「发布」两条。
 - **秘密扫描**：本仓无 token／credential（`.gitignore` 已排 `output/`、`release/`、`.env.build`、`__pycache__/`）。
-- **git**：本地 `git init`（`main`），提交「结算 2026-12-29 首版完稿（七部分 28 章＋附录 A–F＋前置后置；未发布、无 DOI）」；`origin` 指向 `https://github.com/lyp0746/settlement-time.git`。
+- **git／GitHub**：本地 `git init -b main`；提交 `90c2b68`「结算 2026-12-29 首版完稿：七部分 28 章＋附录 A–F＋前置后置各 5 件」（95 个文件入库；`output/`、`release/`、`.env.build`、`__pycache__/` 已 ignore）；远端 GitHub 仓库 **lyp0746/settlement-time** 已创建（public），`main` 已推送并跟踪 origin。
 
 ## 2026-12-30　十七轮：前置 5 件＋后置 5 件写齐；FRONT/BACK 填齐；装置完整
 
