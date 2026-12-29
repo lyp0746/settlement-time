@@ -1,6 +1,6 @@
 {
  "title": "结算：主观时间的长度与厚度——低熵开放有限体的变分纲领 / Settlement: The Length and Thickness of Subjective Time: A Variational Program for Low-Entropy Open Finite Systems",
- "description": "<p><b>中文摘要。</b>一个低熵的开放有限体与高熵环境相遇：它必须靠熵输出维持低熵，带宽与时间有限，只能设边界、做选择、做压缩。这本研究纲领从这一个对象出发，用一条变分骨架（预测失配＋熵输出＋编码代价，C≤K）自然导出对称性破缺、不对易、结算与主观时间；锚点密度 a=dN/dt 让「长度」与「厚度」成为同一个积分的两个投影。全书 C 级：模型值不是读数，结论强度不超过证据强度，每一条都写死否证线。</p><p><b>核心主张。</b>边界选择 π 与内部编码 x 共享同一份有限熵预算，交叉项不为零，故两条次序的终点一般不同（序差 Δ）；序差不能无代价抹平，只能串行支付；结算路径被读出的量就是主观时间。三层（基因／领域／元）不是外加分类，而是三项泛函的承担者；微观三层（固化／调用／注意）是同一动力学在三个时间尺度上的展开；弱元层梯度与人类相变由比值 η=g_rec/g_decay 给出（η<1 连续带、η=1 阈值）。AI 有领域层与架构元层但缺基因层，故无人类式主观时间（这不是「没有时间表示」）。</p><p><b>结构。</b>七部分二十八章：一 起点（低熵开放有限体／对称破缺与不对易／结算与主观时间）；二 现象谱（锚点／思考与学习／睡眠与书写／越想越难与既视感／梦）；三 环境耦合（短视频两时相／白噪音／歌词与对话／恢复）；四 谱系与相变（弱元层梯度／动物的时间／人类相变／AI 的两层与缺的那一层／递归自我改进）；五 文学艺术（判据与共识／五类作品分区／首次完整意识到／展示层的边界）；六 形式化与最小模型（骨架的极限／五座桥／最小模型能算什么）；七 边界与收束（反例清单／本书不主张什么／同名不同物／停止规则与接手）。前置五件（总纲、导论、怎么读、术语与符号、路线图），后置五件（结语、后记、术语表、本系列、参考文献），附录 A—F（形式化与证明、数据与复现、协议与稳健性、可证伪登记簿、工具与清单、证据与数据缺口）。</p><p><b>读法。</b>四条路线；「怎么读」里有一页速查与一套「六问」（拿到一个新现象：它站在 ℱ 的哪一项或哪个变量上？落在哪类约束区？有没有否证线？等级是什么？哪里是 N/A？与五本接口的哪一处相邻？）。判一个自己的对象走三步：找它的三项代价；看它共享不共享预算；写一条能被撤的判据。</p><p><b>证据与可复现读数。</b>快照日 2026-12-29／2026-12-30，原始位置为本仓 source/、data/、analysis/。P1 文献 60 条（题录逐条按 DOI 解析；18 条开放全文可取、23 条仅摘要、3 条早期经典摘要 N/A；预印本一律 C）；未核数字 19 条登记为 N/A（其中 15 条禁止写成读数）；动物弱元层梯队六级挂 12 条文献锚点（三处 N/A 照实）；接口表 11 行逐行照录；可自建最小模拟 S1—S8（C 级示意，模型值不是读数）；五座桥写成 C 级形式化草稿、参数全部未标定。</p><p><b>本版。</b>2026-12-29／2026-12-30 完稿：七部分二十八章＋附录 A—F＋前置后置各五件，共 212,920 汉字（正文 189,972、附录 12,505、前置 5,504、后置 4,939）。2026-12-29 已发布于 Zenodo（版本 DOI 10.5281/zenodo.25764093，概念 DOI 10.5281/zenodo.25764092）；尚未进入系列作品计数（works）与合集。</p><p><b>纪律。</b>物理时间本体悬置；信息熵为主变量，热力学熵、信息熵、主观不确定性分开写；模型值不是读数；N/A 不记 0；不做人类实验；外部研究只作可错、弱权重的校准源，不作裁决层；文学艺术是展示层，不是机制证明；可证伪登记簿 append-only，只追加不改旧行；不写禁词（必然、注定、不可避免、无法消除、死路、无可挽回）。</p><p><b>边界。</b>不主张：因果断言、总体比例估计、把物理时间本体写成结论、把痛与死写成读数、把文学展示当推导、把预印本升 A/B、把模型值当读数、自称统一理论。悬置三域：物理时间本体；痛／死等具身度规；非可编码的丰裕与纯物理的掀桌子（账本失效，交棒）。</p><p><b>交付包。</b>印刷版 PDF（A4）、电子阅读版 PDF（B5）、EPUB 3、HTML、Markdown（单文件＋分章）、封面 SVG、README、CITATION.cff、LICENSE、versions/CHANGELOG.md、校对清单.md。正文与图 CC BY 4.0；代码（analysis/、scripts/）MIT。</p><p><b>版本与系列。</b>2026-12-29 立项与首版完稿（2026-12-30 收尾：支撑章增厚、附录、前置后置）；这是系列之外的一部研究纲领，与《真空球》《守墓》《启封》同为研究纲领体裁，尚未并入合集、不计入系列件数。</p><p><b>Abstract.</b>A low-entropy open finite system meets a high-entropy environment: it must maintain internal low entropy by exporting entropy, its bandwidth and time are bounded, and it must therefore draw boundaries, make choices and compress. From this single object and one variational skeleton (prediction mismatch plus entropy output plus coding cost, with C ≤ K) this research programme derives symmetry breaking, non-commutativity, settlement and subjective time; anchor density a = dN/dt makes the length and the thickness of lived time two projections of one integral. Grade C throughout: model values are not readings, conclusion strength never exceeds evidence strength, and every claim carries a written falsification line.</p><p><b>Central claim.</b>Boundary selection and internal coding share one finite entropy budget, so the cross term is non-zero and the two orders end differently (order gap); the gap cannot be erased without cost, so payment is serial; the quantity read out of that path is subjective time. Three layers (genetic, domain, meta) are the bearers of the three terms of the functional; three micro-layers (consolidation, retrieval, attention) are the same dynamics on three timescales; the weak meta-level gradient and the human phase transition come from one ratio η = g_rec/g_decay (continuous belt below one, threshold at one). AI has a domain layer and an architectural meta-layer but lacks the genetic layer, hence no human-subjective time — which is not the same as having no time representation.</p><p><b>Structure.</b>Seven parts, twenty-eight chapters; front matter in five pieces, back matter in five pieces, appendices A–F (formalisation and proofs, data and reproduction, protocols and robustness, falsification ledger, tools and checklists, evidence and data gaps).</p><p><b>Evidence and reproducible readings.</b>Snapshot 2026-12-29/2026-12-30; raw material in this repository's source/, data/, analysis/. P1 literature: 60 entries verified by DOI resolution; 19 unverified numbers registered as N/A, 15 of them forbidden to be written as readings; eight minimal simulations S1–S8 (grade C, model values are not readings); five bridges written as grade-C formal drafts with all parameters uncalibrated.</p><p><b>Honest discipline.</b>Physical time is bracketed; information entropy is the main variable and thermodynamic, information and subjective entropy are kept apart; N/A is never written as 0; no human experiments; the falsification ledger is append-only; no fatalism words.</p><p><b>Boundaries.</b>No causal claims, no population proportions, no readings of pain or death, no literary display treated as proof, no preprints promoted to A/B, no claim of a unified theory. Three suspended domains are stated and handed over.</p><p><b>Package.</b>Print PDF (A4), e-reader PDF (B5), EPUB 3, HTML, Markdown, cover SVG, README, CITATION.cff, LICENSE.</p><p><b>Edition.</b>2026-12-29 project start and first complete draft, 2026-12-30 closing round (supporting-chapter thickening, appendices, front and back matter). Published on Zenodo on 2026-12-29 (version DOI 10.5281/zenodo.25764093, concept DOI 10.5281/zenodo.25764092); not yet in the series count (works), registry or collection.</p>",
+ "description": "<p><b>中文摘要。</b>一个低熵的开放有限体与高熵环境相遇：它必须靠不断向环境输出熵来维持内部低熵（开放），带宽、时间与身体预算有上限（有限），低熵不是免费状态（低熵）。三者撞在一起，逼出边界、选择与压缩。这本研究纲领从一个对象出发，用一条变分骨架（预测与信息的失配、向环境的熵输出、编码代价与容量约束，C ≤ K）自然导出对称性破缺、不对易、结算与主观时间；锚点密度 a = dN/dt 让「长度」与「厚度」成为同一个积分的两个投影。正文七部分二十八章，189,972 汉字；附录 A—F 12,505 汉字；前置五件与后置五件；全书 source 合计 212,920 汉字。全书 C 级：模型值不是读数，结论强度不超过证据强度，每一条都写死否证线；可证伪登记簿是待检清单——里面没有一条否证线被实际读数触发过。</p><p><b>核心主张。</b>边界选择 π 与内部编码 x 共享同一份有限熵预算，交叉项不为零（∂²ℱ/∂π∂x ≠ 0），故两条次序的终点一般不同（序差 Δ）；序差不能无代价抹平，只能沿一条次序串行支付（结算）；结算路径被读出的量就是主观时间（T_s = Φ(S)，Φ 单调）；锚点密度 a = dN/dt 让长度与厚度同取 ∫a dt，只差一个未标定的常数。三层（基因层、领域层、元层）不是外加分类，而是三项泛函的承担者：耗散 Σ 由基因层承担（不可逆代价锚：会累、会痛、会死），失配由领域层承担，容量的选择由元层承担；微观三层（固化、调用、注意）是同一动力学在三个时间尺度（τ慢 ≫ τ快）上的展开。弱元层梯度与人类相变由比值 η = g_rec/g_decay 给出：η < 1 是连续带，η = 1 是阈值（发散被有限预算截断成断层）。AI 有领域层与架构元层而缺基因层（无熵输出、无死亡边界），故没有人类式主观时间——这不是「没有时间表示」（它有序列位置、训练步数、可写入的时间戳）。</p><p><b>结构。</b>七部分：一 起点（第 1 章 低熵的开放有限体：三个事实，一次碰撞；第 2 章 对称破缺与不对易：共享一份熵预算；第 3 章 结算与主观时间：长度与厚度是同一个积分）；二 现象谱（第 4 章 锚点：一个线索，拉回整段场景；第 5 章 思考与学习：新的一天为什么更长；第 6 章 睡眠与书写：没有锚点的那几个小时；第 7 章 越想越难：越调越偏的回忆与既视感；第 8 章 梦：节点密度与一分钟的尖峰）；三 环境耦合（第 9 章 短视频两时相：先变快，然后难熬；第 10 章 白噪音：不是打断，是进不去；第 11 章 歌词与对话：能被降权的背景；第 12 章 恢复：外部节律锚与重新校准）；四 谱系与相变（第 13 章 弱元层梯度：不是有没有，是多少；第 14 章 动物的时间：心理时间旅行与标记的边界；第 15 章 人类相变：越过阈值的那一步；第 16 章 AI 的两层与缺的那一层；第 17 章 递归自我改进：元层能追平，基因层不能）；五 文学艺术（第 18 章 判据与共识：这是展示，不是推导；第 19 章 五类作品分区：锚点、分岔、顺序反转、尺度错位、等待空转；第 20 章 首次完整意识到：同构，但不重演；第 21 章 展示层的边界：不硬套模型）；六 形式化与最小模型（第 22 章 骨架的极限：容量无限、耗散为零、交叉项为零；第 23 章 五座桥：分岔、η、慢基线、离线、可归类度；第 24 章 最小模型能算什么，不能算什么）；七 边界与收束（第 25 章 反例清单：三类反例，三种分量；第 26 章 本书不主张什么；第 27 章 同名不同物：与五本并排的接口；第 28 章 停止规则与接手）。每部分有一个支撑章（hub）：第 3、8、9、13、19、23、28 章。前置五件（总纲、导论、怎么读、术语与符号、路线图）；后置五件（结语、后记、术语表、本系列、参考文献与延伸阅读）；附录 A—F：形式化与证明（含五桥草稿 A.6—A.10 与主观时间率五项因子 A.5）、数据与复现、协议与稳健性（含四条更正记录 C.5）、可证伪登记簿（F1—F5 与全书否证线索引）、工具与清单（接口表、九类时间体验机制、五类分区点名、编码方案、链条清单、学习通过标准）、证据与数据缺口。</p><p><b>读法。</b>四条路线，按你想拿它做什么分。想核判据的人：第 22—24 章（极限、五桥、最小模型）→ 附录 D（否证线）→ 附录 F（缺口）。手里有一个现象要归类的人：第 4—12 章（锚点、思考与学习、睡眠与书写、越想越难、梦、短视频两时相、白噪音、歌词与对话、恢复）→ 第 24 章的分栏纪律（模型值不是读数）→ 附录 E 的一页速查。要改这本书的人：第 25 章（反例清单）→ 第 26 章（本书不主张什么）→ 附录 C（协议与稳健性）。读整本的人：一 → 七。速查在「怎么读」的二.2：拿到一个新现象，先问六问——它站在 ℱ 的哪一项或哪个变量上？落在哪一类约束区？有没有否证线？等级是什么？哪里是 N/A？与五本接口的哪一处相邻？判一个自己的对象走三步：找它的三项代价；看它共享不共享预算；写一条能被撤的判据。</p><p><b>证据与可复现读数。</b>快照日 2026-12-29／2026-12-30，原始位置为本仓 source/、data/、analysis/。P1 文献 60 条（题录逐条按 DOI 解析：34 条开放全文可取、23 条仅摘要、3 条早期经典摘要 N/A——Tulving & Thomson 1973、Loftus & Palmer 1974、Salamé & Baddeley 1982；预印本一律 C：Garikaparthi 2026、Srikanth 等 2026、Wu 等 2026、Jiang 等 2026）；未核数字 19 条登记为 N/A（其中 15 条禁止写成读数：34%、+1.71 s、r=0.38、N=151、6.2 万、54.3%/34.4%、<2.5%、50% 运动任务、5—10 倍、1—4 倍、40%—60%、10 分钟眨眼、扫视 0.4、15 年等）；动物弱元层梯队六级挂 12 条文献锚点（蚂蚁、狮子、猪三处无元认知实验，记 N/A）；接口表 11 行逐行照录；可自建最小模拟 S1—S8（S1 两序终点差随耦合；S2 边界密度→读数；S3 慢基线三时相（消费中 tempo 由 1.46 趋 1.00、戒断后 0.06→0.97、回基线约 2.7τ）；S4 梦/清醒节点密度比与保留率；S5 可归类度阈值 u_c=0.40；S6 δ 尖峰 A₀∝PE(1−f) 与尖峰后记忆；S7 η 的期望层数 1/(1−η)；S8 分岔阈值 r=0、β_c≈0.200），一律 C 级示意、模型值不是读数；五座桥写成 C 级形式化草稿、参数全部未标定；四道关：lint 0 error／0 warn；validate.sh 通过；epub_audit ok；产物与页数实测。</p><p><b>本版。</b>2026-12-29 立项与首版完稿（七部分二十八章＋附录 A—F＋前置后置各五件）。2026-12-30 收尾：七章支撑章增厚（第 3 章 主观时间率五项因子与「时间是先验」；第 5 章 学习通过标准；第 8 章 梦场景切换频率操作化与「不要用时间比」、专家标记数；第 9 章 五环链条；第 13 章 种群智能与智能定义；第 18 章 文学编码方案；第 19 章 九类时间体验机制与五部原素材点名）；css 整体同步《启封》最新版（extra.css 与 B5 封面规则，此前缺这些规则会让整册被 Chrome 缩到 0.93、封面只剩 93%、正文字号 11.8→11.0）；目录跳转修正（前置小节 id 与章撞名，改 secI／secH／secR）；内容提要由 173 汉字扩到 879 汉字四段；封面重绘（不对易小方：两条路径终点差 Δ；锚点密度刻度线 a = dN/dt）。2026-12-29 已发 Zenodo：版本 DOI 10.5281/zenodo.25764093，概念 DOI 10.5281/zenodo.25764092；工作台见 GitHub release 资产 settlement-time-station.html。</p><p><b>诚实纪律。</b>可证伪登记簿 append-only，只追加不改旧行；第二章以外的每一条主张都写死否证线（全书 40 余条 A/B 线，另有 C 线同处登记）；「本书不主张什么」写明十一条不主张与十条一律不写的句式；等级写在装置里，不在每句里表演式谦逊；模型值不是读数（引 S 编号必连写「示意（C），模型值不是读数」）；N/A 不记 0、不写「无」；物理时间本体悬置；信息熵为主变量，热力学熵、信息熵与主观不确定性分开写；外部研究只作可错、弱权重的校准源，不作裁决层；文学艺术是展示层，不是机制证明，也不是数学推导；不做人类实验，个人长期观察只作单样本（L5）；不写禁词（必然、注定、不可避免、无法消除、死路、无可挽回）。</p><p><b>边界。</b>悬置三域：物理时间本体（不参与推导，也不能拿它反证主观层）；痛／死等具身度规（无公共 proxy 前悬置）；非可编码的丰裕与纯物理的掀桌子（账本失效，交棒）。已知缺口照写：五座桥的参数全部未标定（桥① 的 κ_T／κ_Σ／κ_C／σ₀／c₀ 与 β、λ、K；桥② 的 g_rec／g_decay，0／1／3 级缺实验；桥③ 的 τ_b；桥④ 的 ρ／τ_d／τ_m；桥⑤ 的 θ／s／c_max 与独立可归类度 u）；η 无实验尺度；P1 的 18 条闭源只到摘要级、三条早期经典摘要 N/A；梦/清醒同主题节点密度比无公共读数；白噪音与「深度沉浸」无直接对照（现有文献测的是任务表现）；短视频缺同批人三时相数据；共识判据四条未过核验；原素材 15 条数字 N/A；无自采数据。</p><p><b>交付包。</b>印刷版 PDF（A4，416 页，含封面与四级书签）、电子阅读版 PDF（B5，618 页）、EPUB 3、网页版 HTML（两版）、Markdown（单文件＋分章 zip）、封面 SVG、工作台（单文件、断网可开：读／图／五个沙盘／五条裁决／问）、README、RELEASE-NOTES、MANIFEST、SHA256SUMS、CITATION.cff、LICENSE。正文与图 CC BY 4.0；代码（analysis/、scripts/）MIT。正文 189,972 汉字，附录 12,505，前置 5,504，后置 4,939。</p><p><b>版本与系列。</b>2026-12-29 首版；版本 DOI 10.5281/zenodo.25764093；概念 DOI 10.5281/zenodo.25764092（Zenodo 记录 25764093）。系列指同一作者的十本书与十五篇工作论文（件数以 registry 为准），本书是系列之外的一部研究纲领（第十五册），与《真空球》《守墓》《启封》同体裁，只并排、不合并、不换算，尚未进入合集、不计入系列件数；接口并排见附录 E 与第 27 章。</p><p><b>Abstract.</b>A low-entropy open finite system meets a high-entropy environment: it must keep its internal low entropy by exporting entropy (open), its bandwidth, time and bodily budget are bounded (finite), and low entropy is not a free state. The three facts collide and force boundaries, selection and compression. From this single object and one variational skeleton (prediction mismatch plus entropy output plus coding cost, with C ≤ K) this research programme derives symmetry breaking, non-commutativity, settlement and subjective time; anchor density a = dN/dt makes the length and the thickness of lived time two projections of one integral. Seven parts and twenty-eight chapters, 189,972 Chinese characters of main text, appendices A–F of 12,505 characters, five front pieces and five back pieces, 212,920 characters in all. Grade C throughout: model values are not readings, conclusion strength never exceeds evidence strength, and every claim carries a written falsification line; the falsification ledger is a to-be-tested list and no line has been triggered by an actual reading.</p><p><b>Central claim.</b>Boundary selection and internal coding share one finite entropy budget, so the cross term is non-zero and the two orders end differently (order gap); the gap cannot be erased without cost, so payment is serial; the quantity read out of that path is subjective time; anchor density makes length and thickness one integral up to an uncalibrated constant. Three layers (genetic, domain, meta) are the bearers of the three terms of the functional; three micro-layers (consolidation, retrieval, attention) are the same dynamics on three timescales. The weak meta-level gradient and the human phase transition come from one ratio η = g_rec/g_decay (continuous belt below one, threshold at one). AI has a domain layer and an architectural meta-layer but lacks the genetic layer, hence no human-subjective time — which is not the same as having no time representation.</p><p><b>Structure.</b>Seven parts: I Origins (chapters 1-3); II Phenomenology (4-8: anchor, thinking and learning, sleep and writing, retrieval failure and déjà vu, dream); III Environmental coupling (9-12: short-video two phases, white noise, lyrics and speech, recovery); IV Lineage and phase transition (13-17: weak meta-level gradient, animal time and mental time travel, human phase transition, AI's two layers and the missing one, recursive self-improvement); V Literature and art (18-21: criteria and consensus, five types of works, first complete realisation, the boundary of the display layer); VI Formalisation and minimal models (22-24: limits of the skeleton, five bridges, what minimal models can and cannot do); VII Limits and closing (25-28: counterexample ledger, what this book does not claim, same name different object, stopping rule and handover). Appendices A–F; five front pieces and five back pieces.</p><p><b>Reading paths.</b>Four routes sorted by what you want to do: to check criteria, chapters 22-24 then appendices D and F; to classify a phenomenon, chapters 4-12 then chapter 24 and appendix E; to revise the book, chapter 25, chapter 26, appendix C; to read the whole, parts I to VII. The quick reference in How to Read offers six questions to ask of any new phenomenon and three steps to judge an object of your own.</p><p><b>Evidence and reproducible readings.</b>Snapshot 2026-12-29/2026-12-30; raw material in this repository's source/, data/, analysis/. P1 literature: 60 entries verified by DOI resolution (34 open full texts available, 23 abstract only, 3 early classics with abstract N/A); preprints are grade C; 19 unverified numbers registered as N/A, 15 of them forbidden to be written as readings; the six-level animal ladder carries 12 literature anchors with three N/A; the interface table is transcribed row by row (11 rows); eight minimal simulations S1–S8 (grade C, model values are not readings); five bridges written as grade-C formal drafts with all parameters uncalibrated; four gates: lint 0 error / 0 warn, validate.sh pass, epub_audit ok, page counts measured.</p><p><b>This edition.</b>2026-12-29 project start and first complete draft. 2026-12-30 closing round: seven supporting chapters thickened; CSS synchronised to the latest sibling volume (extra.css and B5 cover rules, without which the whole book is scaled to 0.93 by the renderer); table-of-contents anchors fixed (duplicate ids); abstract expanded from 173 to 879 Chinese characters; cover redrawn (non-commutative square with gap Δ; anchor-density tick line a = dN/dt). Published on Zenodo on 2026-12-29: version DOI 10.5281/zenodo.25764093, concept DOI 10.5281/zenodo.25764092.</p><p><b>Honest discipline.</b>The falsification ledger is append-only; every claim carries a written falsification line; what this book does not claim is stated in chapter 26; grades sit in the apparatus; model values are not readings; N/A is never written as 0; physical time is bracketed; information entropy is the main variable and the three entropies are kept apart; external studies are fallible, weak-weighted calibration sources and never an arbiter; literature and art are a display layer, not proof and not derivation; no human experiments; personal long observation is a single case (L5); no fatalism words.</p><p><b>Boundaries.</b>Three suspended domains: the ontology of physical time; embodied metrics such as pain and death; non-encodable abundance and purely physical table-flipping (the ledger fails, hand over). Known gaps are written down: all bridge parameters uncalibrated; η has no experimental scale; 18 closed-access P1 entries stay at abstract level; three early classics have N/A abstracts; dream/wake node-density ratio has no public reading; no direct comparison between white noise and deep immersion; no three-phase short-video data from one cohort; the four consensus criteria have not been verified; 15 source numbers are N/A; no self-collected data.</p><p><b>Package.</b>Print PDF (A4, 416 pages, cover and four-level bookmarks), e-reader PDF (B5, 618 pages), EPUB 3, web HTML (two layouts), Markdown (single file plus chapter zip), cover SVG, workbench (single file, offline: read / map / five labs / five verdicts / Q&A), README, RELEASE-NOTES, MANIFEST, SHA256SUMS, CITATION.cff, LICENSE. Text and figures CC BY 4.0; code MIT.</p><p><b>Version and series.</b>2026-12-29 first edition; version DOI 10.5281/zenodo.25764093; concept DOI 10.5281/zenodo.25764092 (Zenodo record 25764093). The series consists of ten books and fifteen working papers (counts per the registry); this book is a research programme outside the series (the fifteenth volume), of the same genre as The Vacuum Sphere, Grave-Keeping and Unsealing; it is placed alongside them, not merged and not converted; it is not in the collection and does not count toward the series.</p>",
  "creators": [
   {
    "person_or_org": {
@@ -19,30 +19,65 @@
  "keywords": [
   "结算",
   "主观时间",
-  "锚点密度",
   "长度与厚度",
+  "锚点密度",
   "低熵开放有限体",
   "变分",
   "对称性破缺",
   "不对易",
-  "熵",
+  "序差",
+  "结算作用量",
+  "熵输出",
+  "有限容量",
   "三层",
-  "弱元层",
-  "相变",
+  "微观三层",
+  "固化",
+  "调用",
+  "注意",
+  "弱元层梯度",
+  "序参量",
+  "人类相变",
+  "AI 缺基因层",
+  "递归自我改进",
   "锚点",
   "白噪音",
-  "短视频",
+  "可归类度",
+  "短视频两时相",
+  "校准基线",
   "梦",
   "节点密度",
-  "研究纲领"
+  "稀疏读出",
+  "δ 尖峰",
+  "既视感",
+  "标记",
+  "五座桥",
+  "最小模型",
+  "否证线",
+  "反例清单",
+  "展示层",
+  "研究纲领",
+  "证据分级",
+  "settlement",
+  "subjective time",
+  "anchor density",
+  "length and thickness",
+  "low-entropy open finite system",
+  "variational",
+  "symmetry breaking",
+  "non-commutativity",
+  "settlement action",
+  "weak meta-level gradient",
+  "phase transition",
+  "research programme",
+  "falsifiability"
  ],
  "subjects": [
   {
-   "term": "Cognitive Science",
+   "term": "Complex Systems",
    "scheme": "custom"
   },
   {
-   "term": "Complex Systems",
+   "term": "Cognitive Science",
    "scheme": "custom"
   },
   {
@@ -52,9 +87,41 @@
   {
    "term": "Research Program",
    "scheme": "custom"
+  },
+  {
+   "term": "Evidence Grading",
+   "scheme": "custom"
+  },
+  {
+   "term": "Falsifiability",
+   "scheme": "custom"
+  },
+  {
+   "term": "Phase Transitions",
+   "scheme": "custom"
+  },
+  {
+   "term": "Variational Methods",
+   "scheme": "custom"
+  },
+  {
+   "term": "Information Theory",
+   "scheme": "custom"
+  },
+  {
+   "term": "Memory and Sleep",
+   "scheme": "custom"
+  },
+  {
+   "term": "Anthropology of Time",
+   "scheme": "custom"
+  },
+  {
+   "term": "Systems Thinking",
+   "scheme": "custom"
   }
  ],
- "notes": "研究纲领（C 级）；系列之外（第十五册），尚未进入 series 计数、registry works 与合集。2026-12-29 立项与首版完稿（七部分 28 章＋附录 A–F＋前置后置各 5 件）；2026-12-30 收尾（支撑章增厚、封面满版、目录跳转、内容提要扩写）。 已发布（2026-12-29 首版）：记录 25764093，版本 DOI 10.5281/zenodo.25764093，概念 DOI 10.5281/zenodo.25764092。工作台见 GitHub release 资产 settlement-time-station.html。",
+ "notes": "研究纲领（C 级）；系列之外第十五册，不进合集、不进 registry 的 works。2026-12-29 立项与首版完稿（七部分二十八章＋附录 A—F＋前置后置各五件）；2026-12-30 收尾（支撑章增厚、css 同步、目录跳转、内容提要扩写、封面重绘）。已发布（2026-12-29）：记录 25764093，版本 DOI 10.5281/zenodo.25764093，概念 DOI 10.5281/zenodo.25764092。工作台见 GitHub release 资产 settlement-time-station.html。",
  "license": "cc-by-4.0",
  "upload_type": "publication",
  "publication_type": "book",
@@ -65,29 +132,80 @@
  "related_identifiers": [
   {
    "identifier": "https://github.com/lyp0746/settlement-time",
-   "relation": "issupplementedby",
-   "scheme": "url",
-   "resource_type": "software"
+   "relation": "isSupplementedBy",
+   "resource_type": "software",
+   "scheme": "url"
   },
   {
    "identifier": "https://github.com/lyp0746/series-workspace",
-   "relation": "ispartof",
-   "scheme": "url",
-   "resource_type": "software"
+   "relation": "isPartOf",
+   "resource_type": "software",
+   "scheme": "url"
   },
   {
-   "identifier": "10.5281/zenodo.25249856",
+   "identifier": "10.5281/zenodo.24972266",
    "relation": "references",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.25248823",
+   "identifier": "10.5281/zenodo.25203644",
    "relation": "references",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.25490716",
+   "identifier": "10.5281/zenodo.25490715",
    "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25302892",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23217100",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23323276",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23345012",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23440900",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23637235",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.23440911",
+   "relation": "references",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25764092",
+   "relation": "isVersionOf",
+   "resource_type": "publication",
    "scheme": "doi"
   }
  ],
