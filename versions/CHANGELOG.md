@@ -1,3 +1,13 @@
+## 2026-12-30　十九轮：工作台做成并投放；发布包；registry 草稿行；作品集同步
+
+- **工作台**：`assets/settlement-time-station.html`（942 KB；28 章／5 个沙盘／5 条裁决 F1–F5／卡片）；生成：`make_station.py` 的 BOOKS 加 `settlement-time`（`_series/tools/make_station.py`），`learn_labs.py` 加 `LABS["settlement-time"]`（桥③ tempo=a/b、桥⑤ u_c 阈值、桥② η 层数、桥④ δ 尖峰、[失配/耗散/容量/换序] 四选项）。
+- **为工作台裁决页**：`source/appendix_d.html` 表 D.1 表头改为「线号｜命题｜对应章｜否证口（看到什么就撤）｜状态」，五行加状态「未触发」（值不变，只多一列）；于是裁决页读出 F1–F5 五条。
+- **投放**：`publish_viz.py` 的 BOOKS 加 `settlement-time`，中文名映射加「结算」→ 33 件投放；`工作台/结算.html` 与 `release/结算.html` 已落（1.45 MB）。
+- **发布包**：`bash scripts/release.sh` 生成 `release/`（print.pdf 8.0 MB、ereader.pdf 7.7 MB、epub 1.3 MB、html、md、markdown.zip、cover.svg、MANIFEST、SHA256SUMS），并自动补 MANIFEST 与校验。
+- **实测页数**：印刷版 **386 页 A4**；电阅版 **369 页 B5**。
+- **作品集同步**：印刷版 PDF 复制到 `李毅芃作品集/研究纲领（4本）/结算：主观时间的长度与厚度——低熵开放有限体的变分纲领.pdf`；目录文件夹 `研究纲领（3本）` → `研究纲领（4本）`；`_zenodo/registry.json` 的 `unpublished` 追加草稿行（册「第十五册（系列之外）」、状态「未发布（2026-12-29 立项与首版完稿；2026-12-30 收尾；无 DOI）」、记录ID/DOI 留空）；`make_catalog.py` 重生成 `作品总目录.html`（38 张卡片；题头「四部研究纲领（《真空球》《守墓》《启封》《结算》）」；结算卡片显示「386 页 · 未发布」＋工作台 →＋PDF →）。
+- **注意**：`unpublished` 行是**草稿**（无 DOI、无记录 ID）；works 计数未变（仍 26 件）；未发布。
+
 ## 2026-12-30　十八轮：发布前本仓准备＋git 初始化
 
 - **README.md 收口**：去掉旧的「3 章／1 部分／5,727 汉字」；改为完稿状态（7 部分 28 章＋附录 A–F＋前置后置各 5 件；正文 189,972／全书 212,920 汉字）；结构表补 `SOURCE-COVERAGE`、`CHAPTER-KIT`、`CHAPTER-BRIEFS`、`unverified_numbers`、`sim_settlement` S1–S8；新增「发布状态」一节（未发布、无 DOI、未入 registry `works`、未入合集；`.zenodo.json` 为草稿）。
