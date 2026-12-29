@@ -62,7 +62,7 @@
 - 文档：`docs/` 全套（见 §1）；`docs/README.md` 是索引。
 - 数据：`data/{claims.csv,p1_literature.csv,animal_meta_ladder.csv,interface_map.csv,README.md}`。
 - 分析：`analysis/{README.md,sim_settlement.py,results/sim_settlement.txt}`（S1 不对易序差/S2 事件边界密度/S3 慢基线弛豫；C 级示意，已运行）。
-- 资产：`assets/css/*`（复制真空球）、`assets/svg/cover.svg`（《结算》封面）、`assets/svg/README.md`、`assets/figures/README.md`；`interactive/README.md`。
+- 资产：`assets/css/*`（**2026-12-30 已整体同步《启封》最新版**：含 `extra.css` 与 B5 封面规则；新书初始化从最新仓复制，勿抄旧版）、`assets/svg/cover.svg`（《结算》封面）、`assets/svg/README.md`、`assets/figures/README.md`；`interactive/README.md`。
 - 脚本：`scripts/{build.sh,validate.sh,release.sh}`。
 - 元数据：`README.md`、`CITATION.cff`（无 DOI）、`LICENSE`、`versions/CHANGELOG.md`、`校对清单.md`。
 

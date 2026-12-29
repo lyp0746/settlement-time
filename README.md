@@ -7,7 +7,8 @@
 > **仓库名**：`settlement-time`
 > **系列**：研究纲领（系列之外的新纲领；**尚未进入系列作品计数、registry 与合集**）
 > **版本**：2026-12-29 立项与首版完稿／2026-12-30 收尾（支撑章增厚、附录、前置后置）
-> **状态**：C 级完稿；**未发布；无 DOI**
+> **状态**：C 级完稿；**已发布**（2026-12-29 首版）
+> **本版 DOI**：[10.5281/zenodo.25764093](https://doi.org/10.5281/zenodo.25764093)　·　**概念 DOI**：[10.5281/zenodo.25764092](https://doi.org/10.5281/zenodo.25764092)
 > **规模**：7 部分 28 章 ＋ 附录 A–F ＋ 前置 5 件、后置 5 件；正文 189,972 汉字，全书 source 合计 212,920 汉字（实测，见 `scripts/validate.sh` 与 `source/`）
 > **许可**：正文与图 CC BY 4.0　·　代码（`analysis/`、`scripts/`）MIT
 
@@ -65,4 +66,5 @@ bash scripts/build.sh               # PDF/EPUB/Markdown
 
 ## 发布状态
 
-**未发布、无 DOI、未入 registry `works`、未入合集。** `.zenodo.json` 为草稿（元数据就绪，待预留 DOI 后回填）；`CITATION.cff` 无 DOI 字段。发布前不做任何 DOI 声明。
+**已发布（2026-12-29 首版）**：版本 DOI `10.5281/zenodo.25764093`，概念 DOI `10.5281/zenodo.25764092`（Zenodo 记录 25764093）。
+尚未进入系列作品计数（`works`）与合集；`registry.json` 只在 `unpublished` 留一行。`.zenodo.json`／`CITATION.cff` 已回填 DOI。下载见 GitHub Release（资产名 ASCII）。

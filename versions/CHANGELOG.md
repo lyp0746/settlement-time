@@ -1,3 +1,14 @@
+## 2026-12-30　二十一轮：css 同步《启封》最新版（错误记忆纠正）；Zenodo 首版发布；GitHub 收口
+
+- **错误记忆纠正（表格 C.3 式：原写法—现写法—触发证据）**
+  | 原写法 | 现写法 | 触发证据 |
+  |---|---|---|
+  | `docs/HANDOVER.md` 装置清单「`assets/css/*`（复制真空球）」；CHANGELOG 二十轮「本仓 css 抄自《真空球》旧版、缺《启封》12 月两处」 | **`assets/css/*` 已整体同步《启封》（memory-reconstruction）最新版**（`paper.css`／`book.css`／`ereader.css`／`extra.css`；`paper.css` 另留本作摘要多段两行）；新书初始化一律从最新仓复制，勿抄旧版 | 2026-12-30 用 `diff` 比对三仓 css：settlement 与启封差 5／26／7 行（缺 `extra.css` 与 B5 封面四行）；同步后差 0（`paper.css` 只剩本作自有的 `.abp` 两行） |
+- **Zenodo 首版发布**：记录 **25764093**；版本 DOI **10.5281/zenodo.25764093**；概念 DOI **10.5281/zenodo.25764092**；14 个文件（release 13 件＋CITATION.cff）；发布前断言通过（license／keywords／creators／related 非空；description `*` 计数 0；version=2026-12-29；全部文件 completed）。发布用 `_zenodo/publish_settlement_time.py`（草稿→预留→回填→上传→发布）。
+- **回填**：`CITATION.cff`（`doi`）、`README.md`（本版／概念 DOI＋发布状态）、`.zenodo.json`（notes）、`docs/RELEASE-NOTES.md`（2026-12-29 发布节）、`_zenodo/registry.json`（unpublished 行：状态＝已发布、记录ID 25764093、版本／概念 DOI）、`_zenodo/draft_settlement-time.json`、`_zenodo/published_settlement-time-2026-12-29.json`。
+- **元数据实况（如实记）**：本 Zenodo 实例的 v2 API 在 PUT `subjects` 时丢弃该字段（试过 `[{"subject":…}]` 与 `[{"term":…}]` 均回 0；已发布记录 25302895 的 subjects 亦为旧界面入口所置）；`rights` 被映射为 `license:{id:cc-by-4.0}`（已在）；`keywords`（4 条）与 `related_identifiers`（5 条）已存。**四类断言按 `rights or license` 与 `subjects or keywords` 计**，不做假报。
+- **产物**：印刷版 416 页 A4、电阅版 618 页 B5；封面 1.00 满版、正文 11.8pt。
+
 ## 2026-12-30　二十轮：三处修（封面不满版／目录跳转／内容提要太短）
 
 - **根因与修法（封面未满版、整册被缩放）**：本仓 `assets/css` 抄自《真空球》旧版，缺《启封》12 月加的两处：`assets/css/extra.css`（`table.nat th{white-space:normal}`、`pre{pre-wrap}`、`img{max-width:100%}` 等——宽表把版心撑破，Chrome 把整册缩到 0.93，封面跟着缩成 93%、正文字号 11.8→11.0）；`ereader.css` 缺 B5 封面规则（`@page :first{size:B5}`、176×250mm）。**已补齐**（拷入 `extra.css`；`ereader.css` 追加 4 行）。修后：封面覆盖 **1.00×1.00**（A4 与 B5 均满版）、正文字号 **11.8pt**；印刷版 386→**416 页**，电阅版 369→**618 页**。

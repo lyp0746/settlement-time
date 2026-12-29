@@ -293,6 +293,6 @@ table.nat th { text-align: center; }
          font-size: 9.4pt; line-height: 1.75; color: #3f3f3f; }
 .route b { color: #7a5a1e; }
 
-/* 摘要三段式：段首缩进，段间留白（2026-12-08） */
+/* 摘要多段：段首缩进，段间留白（本作 book.json abstract 为四段） */
 .abstract p.abp { margin: 0 0 .55em; text-indent: 2em; }
 .abstract p.abp:last-of-type { margin-bottom: 0; }

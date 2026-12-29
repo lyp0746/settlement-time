@@ -16,3 +16,9 @@
 
 - `data/p1_literature.csv` 扩为 9 列（+`n`、`effect`）；39 条逐条核回；4 条更正（含 `Walker 2005` → `Stickgold 2005`）。
 - 详见 `docs/P1-VERIFICATION.md` §0–§4 与 `versions/CHANGELOG.md`。
+
+## 2026-12-29　Zenodo 首版发布
+
+- 记录 **25764093**；版本 DOI **10.5281/zenodo.25764093**；概念 DOI **10.5281/zenodo.25764092**。
+- 交付：印刷版 PDF 416 页 A4、电阅版 618 页 B5、EPUB 3、HTML（两版）、Markdown（单文件＋分章 zip）、封面 SVG、工作台（单文件）、README、RELEASE-NOTES、MANIFEST、SHA256SUMS、CITATION.cff。
+- 本版订正（2026-12-30 收尾）：封面满版（补 `extra.css` 与 B5 封面规则，整册不再被缩 0.93）；目录跳转（前置小节 id 撞章改名）；内容提要 173→879 汉字；封面重绘（不对易小方 Δ 与锚点密度刻度线 `a=dN/dt`）。
