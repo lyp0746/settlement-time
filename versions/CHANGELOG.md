@@ -8,6 +8,8 @@
 - **回填**：`CITATION.cff`（`doi`）、`README.md`（本版／概念 DOI＋发布状态）、`.zenodo.json`（notes）、`docs/RELEASE-NOTES.md`（2026-12-29 发布节）、`_zenodo/registry.json`（unpublished 行：状态＝已发布、记录ID 25764093、版本／概念 DOI）、`_zenodo/draft_settlement-time.json`、`_zenodo/published_settlement-time-2026-12-29.json`。
 - **元数据实况（如实记）**：本 Zenodo 实例的 v2 API 在 PUT `subjects` 时丢弃该字段（试过 `[{"subject":…}]` 与 `[{"term":…}]` 均回 0；已发布记录 25302895 的 subjects 亦为旧界面入口所置）；`rights` 被映射为 `license:{id:cc-by-4.0}`（已在）；`keywords`（4 条）与 `related_identifiers`（5 条）已存。**四类断言按 `rights or license` 与 `subjects or keywords` 计**，不做假报。
 - **产物**：印刷版 416 页 A4、电阅版 618 页 B5；封面 1.00 满版、正文 11.8pt。
+- **元数据订正（发布后，不改 DOI、不发新版本）**：`.zenodo.json` 描述原写「未发布；无 DOI」→ 已改为已发布并附版本／概念 DOI；按 AGENTS §7 流程（POST /draft → PUT → POST publish）提交，`doi` 与 `conceptdoi` 未变、文件 14 个未变。
+- **GitHub 收口**：about（description／homepage＝版本 DOI／topics 8 个）；tag **2026-12-29**；**一个 release**（`2026-12-29 首版 · 结算`，13 个 ASCII 资产，含工作台 `settlement-time-station.html`）；tag 1／release 1。
 
 ## 2026-12-30　二十轮：三处修（封面不满版／目录跳转／内容提要太短）
 
