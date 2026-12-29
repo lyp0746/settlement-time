@@ -4,7 +4,8 @@
 - **目录跳转（重复 id）**：前置「导论一.1」「怎么读二.1」「路线图四.1」用 `id="sec1-1"／"sec2-1"／"sec4-1"`，与第 1／2／4 章同 id；Chrome 命名目标取第一处 → 目录里 1.1／2.1／4.1 跳到前置。**已改**（`front_intro` sec1-* → `secI-*`；`front_howto` sec2-* → `secH-*`；`front_roadmap` sec4-1 → `secR-1`）；重建后重复 id 0 个，`1.1→p29`、`2.1→p40`、`4.1→p66` 正确。
 - **内容提要太短**：`source/book.json` 的 `abstract` 由 173 汉字改为 **879 汉字**、四段（问题与起点／骨架与四件事／结构与去处／纪律与不做什么），照《启封》口径（启封 677）；版面成 `abstract-page` 四段 `<p class="abp">`。
 - **链条重跑**：`build.sh` → `release.sh`（print 416 页 A4／ereader 618 页 B5）→ `publish_viz.py`（33 件）→ 印刷版 PDF 入 `作品集/研究纲领（4本）/`（8.2 MB）→ `registry.json` unpublished 说明页数改 416／618 → `make_catalog.py`（38 卡；结算显示「416 页 · 未发布」）→ release MANIFEST／SHA256SUMS 补回 `结算.html`（108 文件）。
-- **校验**：lint 0 error / 0 warn；validate.sh 通过；epub_audit ok。
+- **封面重绘（贴合主题）**：旧封面是「三圈＋斜线＋時」的通用装饰，换成与本书主题对应的两件图形——右上「不对易小方」（两条路径 π∘x 与 x∘π 终点不同，标 Δ；一条实线一条虚线，终点一金一红）；右下「锚点密度」刻度线（密→疏，下标 a = dN/dt）；金线缩短到 x=500 不再与刻度相撞。
+- **校验**：lint 0 error / 0 warn；validate.sh 通过；epub_audit ok；复测：封面覆盖 1.00×1.00，正文字号 11.8pt（印刷）／12.0pt（电阅）。
 
 ## 2026-12-30　十九轮：工作台做成并投放；发布包；registry 草稿行；作品集同步
 
